@@ -12,8 +12,6 @@ Example policies for each of them can be found by using the endpoint `POST /exam
 - **Usage Logging**: allows data usage if logged to the Clearing House _(message to Clearing House not implemented yet)_
 - **Usage Notification**: allows data usage with notification message (notification endpoint URI) _(notification handling not implemented yet)_
 
-_For the old patterns in previous versions, please have a look at the corresponding README._
-
 The usage policy is added to the metadata of a resource. 
 The classes at `src/main/java/de/fraunhofer/isst/dataspaceconnector/services/usagecontrol` read, classify, verify, and enforce the policies at runtime.
 There are three points in time when the policies are checked. We distinguish between the provider side and the consumer side.
