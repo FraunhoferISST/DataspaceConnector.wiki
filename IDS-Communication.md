@@ -1,5 +1,3 @@
-## Hands-on IDS Communication
-
 To interact with the running application, the provided [endpoints](#backend-api) at the Swagger UI can be used. In the following, it is explained how to provide data with a connector (from internal and external database) and how to consume this from another one.
 
 First of all, the connector provides an endpoint for requesting its self-description. 
@@ -7,11 +5,11 @@ The self-description is returned as JSON-LD string and contains several informat
 
 ![Selfservice Endpoints](images/selfservice.PNG)
 
-### Providing Data
+## Providing Data
 
 For adding resources to the running connector as data provider, have a look at the following steps.
 
-**Step 1: Register Data Resources to the Connector**
+### Step 1: Register Data Resources to the Connector
 
 The endpoint `POST /admin/api/resources/resource` can be used for registering resources at the connector. This can be done by providing some important information as metadata in JSON format. An example will be explained in the following.
 
@@ -64,7 +62,7 @@ Further endpoints as `PUT` and `GET` `/contract` can be used to add and update t
 Since the IDS policy language is rather complicated and it is not trivial to create a valid policy by hand, endpoints are provided to obtain example policies (`POST /example/usage-policy`) 
 or to validate created strings (`POST /example/policy-pattern`).
 
-**Step 2: Add Data to the Internal Database**
+### Step 2: Add Data to the Internal Database
 
 For adding plain data to the registered resource, take the returned uuid and upload a string with `PUT /{resource-id}/data`.
 With `GET`, the same endpoint can be used to request the data (hint: always the first representation will be loaded). The endpoint
@@ -72,7 +70,7 @@ With `GET`, the same endpoint can be used to request the data (hint: always the 
 
 ![Backend Data Handling Endpoints](images/backend.PNG)
 
-**Step 3: Add Data from an External Database**
+### Step 3: Add Data from an External Database
 
 To distinguish between internally and externally linked data, the resource representation provides the attributes `source` and `sourceType`. 
 Based on the `sourceType`, the connector knows how to retrieve the data string on a data request. If it is set to `local`, the data will be loaded from the internal H2 database.
@@ -87,13 +85,13 @@ For this purpose, the connector provides CRUD operations for `/representation`, 
 
 To build up a connection to a custom database endpoint, e.g. without using http REST, the method `OfferedResourceServiceImpl.getDataString()` and linked methods should be modified accordingly.
 
-### Consuming Data
+## Consuming Data
 
 For requesting data and metadata as a data consumer, two endpoints are provided. A description request is used for requesting the metadata and an artifact request is used for requesting the raw data.
 
 ![Connector Communication Endpoints](images/connector.PNG)
 
-**Step 1: Request a connector's self-description**
+### Step 1: Request a connector's self-description
 
 For sending a POST request, two parameters have to be set: the recipient and the requested element.
 As, in a first step, the data consumer only wants to read the self-description to get a list of resources, the requested element needs to be left empty.
@@ -105,7 +103,7 @@ The uri at e.g. `"@type":"ids:Resource", "@id":"https://w3id.org/idsa/autogen/re
 
 ![Description Request](images/description.PNG)
 
-**Step 2: Request metadata**
+### Step 2: Request metadata
 
 To request the metadata of a specific data resource, use the same description request endpoint and put the resource's uri as requested element. 
 
@@ -116,7 +114,7 @@ If the DAT token within the RequestMessage was not valid, the requested element 
 Next to the printed response, a uuid as validation key is provided. 
 This one is indispensable for requesting the data, as the provider should always first read the metadata and the included policy as contract offer before receiving the actual data.
 
-**Step 3: Request data**
+### Step 3: Request data
 
 As explained before, a single resource can contain multiple representations. Therefore, the data consumer needs to check all available artifacts in the requested metadata and choose one for the data request.
 
@@ -128,7 +126,7 @@ If the DAT token within the RequestMessage was not valid, the requested element 
 
 ![Artifact Request](images/artifact.PNG)
 
-### IDS Broker Communication
+## IDS Broker Communication
 
 For communication with an IDS broker, four endpoints are provided. 
 - `/register` and `/update`: sends a ConnectorUpdateMessage with the connector's self-description as payload
