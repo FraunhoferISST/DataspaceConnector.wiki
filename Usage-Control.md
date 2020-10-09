@@ -1,5 +1,3 @@
-# Usage Control
-
 Since *Version 2.0*, the Dataspace Connector supports usage policies following the [ODRL](https://www.w3.org/TR/odrl-model/#policy) standard. 
 Since *Version 3.1.0*, the implemented ODRL model is replaced by the IDS specific policy language.  
 Using this, the connctor does not support all specified attributes, but the ones to handle eight selected patterns. 
