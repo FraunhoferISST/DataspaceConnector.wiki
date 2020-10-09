@@ -1,6 +1,4 @@
-The Dataspace Connector supports usage policies following the [ODRL](https://www.w3.org/TR/odrl-model/#policy) standard. 
-Since *Version 3.1.0*, the implemented ODRL model is replaced by the IDS specific policy language.  
-Using this, the connctor does not support all specified attributes, but the ones to handle eight selected patterns. 
+The Dataspace Connector supports usage policies written in an IDS specific policy language following the [ODRL](https://www.w3.org/TR/odrl-model/#policy) standard. Using this, the connctor does not support all specified attributes, but the ones to handle eight selected patterns. 
 
 Example policies for each of them can be found by using the endpoint `POST /example/usage-policy`.
 - **Provide Access**: provides data usage without any restrictions
@@ -19,7 +17,7 @@ There are three points in time when the policies are checked. We distinguish bet
 ## Policy Check at Data Provider
 
 When the data provider receives an ArtifactRequestMessage from an external connector, the ArtifactMessageHandler checks the pattern of the policy that was added to the requested resource. 
-If the pattern matches one of the following three, an appropriate policy check is performed: PROVIDE_ACCESS, PROHIBIT_ACCESS, or USAGE_DURING_INTERVAL. 
+If the pattern matches one of the following three, an appropriate policy check is performed: `PROVIDE_ACCESS`, `PROHIBIT_ACCESS`, or `USAGE_DURING_INTERVAL`. 
 
 Depending on the specified rules, the access permission will be set to true or false.
 If it is true, the data provider returns the data. If not, it will respond with a `RejectionReason.NOT_AUTHORIZED`.
@@ -27,10 +25,10 @@ If it is true, the data provider returns the data. If not, it will respond with 
 ## Policy Check at Data Consumer
 
 After the requested data and its metadata are saved in the connector's internal database, it can be accessed by using the according endpoint. 
-If the user wants to get the data from the data consumer's database, the policies of the requested data resource are checked for policies: USAGE_DURING_INTERVAL, DURATION_USAGE, USAGE_UNTIL_DELETION, USAGE_LOGGING, USAGE_NOTIFICATION, and N_TIMES_USAGE.
+If the user wants to get the data from the data consumer's database, the policies of the requested data resource are checked for policies: `USAGE_DURING_INTERVAL`, `DURATION_USAGE`, `USAGE_UNTIL_DELETION`, `USAGE_LOGGING`, `USAGE_NOTIFICATION`, and `N_TIMES_USAGE`.
 The policy is then implemented using the detected pattern. 
 
 As described above, depending on the rule values, the access permission will be set to true or false, and correspondingly, the data is either displayed or not.
 
-On top of that, the `PolicyEnforcement.schedule()` method performs a policy check every minute. If a duty determining the deletion date and time, as in USAGE_UNTIL_DELETION, is detected, usage control is executed.
+On top of that, the `PolicyEnforcement.schedule()` method performs a policy check every minute. If a duty determining the deletion date and time, as in `USAGE_UNTIL_DELETION`, is detected, usage control is executed.
 
