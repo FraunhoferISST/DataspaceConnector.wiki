@@ -3,7 +3,7 @@ To interact with the running application, the provided [endpoints](#backend-api)
 First of all, the connector provides an endpoint for requesting its self-description. 
 The self-description is returned as JSON-LD string and contains several information about the running connector instance. This includes e.g. the title, the maintainer, the Information Model version, and the resource catalog.
 
-![Selfservice Endpoints](images/selfservice.PNG)
+![Selfservice Endpoints](https://raw.githubusercontent.com/FraunhoferISST/Dataspace-Connector/master/images/selfservice.PNG)
 
 ## Providing Data
 
@@ -56,7 +56,7 @@ contain details for the data providing connector how to retrieve the data from c
 
 As for the resources, several endpoints provide CRUD operations for representations.
 
-![Resource Handling Endpoints](images/metadata.PNG)
+![Resource Handling Endpoints](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/metadata.PNG)
 
 Further endpoints as `PUT` and `GET` `/contract` can be used to add and update the usage policy of a resource without having to update the whole metadata model.
 Since the IDS policy language is rather complicated and it is not trivial to create a valid policy by hand, endpoints are provided to obtain example policies (`POST /example/usage-policy`) 
@@ -68,7 +68,7 @@ For adding plain data to the registered resource, take the returned uuid and upl
 With `GET`, the same endpoint can be used to request the data (hint: always the first representation will be loaded). The endpoint
 `/{resource-id}/{representation-id}/data` can be used to request a specific representation of a resource, if multiple have been created.
 
-![Backend Data Handling Endpoints](images/backend.PNG)
+![Backend Data Handling Endpoints](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/backend.PNG)
 
 ### Step 3: Add Data from an External Database
 
@@ -89,7 +89,7 @@ To build up a connection to a custom database endpoint, e.g. without using http 
 
 For requesting data and metadata as a data consumer, two endpoints are provided. A description request is used for requesting the metadata and an artifact request is used for requesting the raw data.
 
-![Connector Communication Endpoints](images/connector.PNG)
+![Connector Communication Endpoints](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/connector.PNG)
 
 ### Step 1: Request a connector's self-description
 
@@ -101,7 +101,7 @@ The value `ids:offeredResource` at `ids:catalog` provides a list of all availabl
 
 The uri at e.g. `"@type":"ids:Resource", "@id":"https://w3id.org/idsa/autogen/resource/a3d79eb3-328b-408e-b1b5-93c0459d98c4"` is needed for further requests.
 
-![Description Request](images/description.PNG)
+![Description Request](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/description.PNG)
 
 ### Step 2: Request metadata
 
@@ -124,7 +124,7 @@ Similar to step 2, if the request is successful, the response body will contain 
 This response, as well, will be deserialized and the data stored into the internal H2 database, next to the corresponding metadata. If the resource was saved successfully, you will get the uuid of it as response. 
 If the DAT token within the RequestMessage was not valid, the requested element could not be found, a policy restriction was detected, or any other error arrived, the response body will contain a RejectionMessage as *header* and the RejectionReason as *payload*.
 
-![Artifact Request](images/artifact.PNG)
+![Artifact Request](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/artifact.PNG)
 
 ## IDS Broker Communication
 
@@ -133,4 +133,4 @@ For communication with an IDS broker, four endpoints are provided.
 - `/unregister`: sends a ConnectorUnavailableMessage
 - `/query`: sends a QueryMessage with a SPARQL command as payload
 
-![Broker Communication Endpoints](images/brokercommunication.PNG)
+![Broker Communication Endpoints](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/brokercommunication.PNG)
