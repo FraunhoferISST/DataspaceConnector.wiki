@@ -2,7 +2,7 @@ The Dataspace Connector supports usage policies following the [ODRL](https://www
 Since *Version 3.1.0*, the implemented ODRL model is replaced by the IDS specific policy language.  
 Using this, the connctor does not support all specified attributes, but the ones to handle eight selected patterns. 
 
-Example policies for each of them can be found by using the endpoint `POST /example/usage-policy` and at the `Snippets` of this project.
+Example policies for each of them can be found by using the endpoint `POST /example/usage-policy`.
 - **Provide Access**: provides data usage without any restrictions
 - **Prohibit Access**: prohibits the data usage
 - **Usage During Interval**: provides data usage within a specified time interval (start + end date)
