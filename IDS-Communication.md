@@ -96,7 +96,7 @@ For requesting data and metadata as a data consumer, two endpoints are provided.
 For sending a POST request, two parameters have to be set: the recipient and the requested element.
 As, in a first step, the data consumer only wants to read the self-description to get a list of resources, the requested element needs to be left empty.
 
-If the request is successful, the response body will contain a DescriptionResponseMessage as *header* and the data provider's self-description as *payload*.
+If the request is successful, the response body will contain a DescriptionResponseMessage as `header` and the data provider's self-description as `payload`.
 The value `ids:offeredResource` at `ids:catalog` provides a list of all available resources that are offered by the data provider. This does **not** contain the raw data. 
 
 The uri at e.g. `"@type":"ids:Resource", "@id":"https://w3id.org/idsa/autogen/resource/a3d79eb3-328b-408e-b1b5-93c0459d98c4"` is needed for further requests.
@@ -107,9 +107,9 @@ The uri at e.g. `"@type":"ids:Resource", "@id":"https://w3id.org/idsa/autogen/re
 
 To request the metadata of a specific data resource, use the same description request endpoint and put the resource's uri as requested element. 
 
-If the request is successful, the response body will contain a DescriptionResponseMessage as *header* and the data resource's metadata as *payload*.
+If the request is successful, the response body will contain a DescriptionResponseMessage as `header` and the data resource's metadata as `payload`.
 It will be deserialized and the metadata stored into the internal H2 database. 
-If the DAT token within the RequestMessage was not valid, the requested element could not be found, a policy restriction was detected, or any other error arrived, the response body will contain a RejectionMessage as *header* and the RejectionReason as *payload*.
+If the DAT token within the RequestMessage was not valid, the requested element could not be found, a policy restriction was detected, or any other error arrived, the response body will contain a RejectionMessage as `header` and the RejectionReason as `payload`.
 
 Next to the printed response, a uuid as validation key is provided. 
 This one is indispensable for requesting the data, as the provider should always first read the metadata and the included policy as contract offer before receiving the actual data.
@@ -120,17 +120,17 @@ As explained before, a single resource can contain multiple representations. The
 
 The artifact request endpoint provides similar parameters as the description request endpoint. Next to the recipient, the requested artifact, and the validation key of the description response have to be set.
 
-Similar to step 2, if the request is successful, the response body will contain an ArtifactResponseMessage as *header* and the data resource's data as *payload*. 
+Similar to step 2, if the request is successful, the response body will contain an ArtifactResponseMessage as `header` and the data resource's data as `payload`. 
 This response, as well, will be deserialized and the data stored into the internal H2 database, next to the corresponding metadata. If the resource was saved successfully, you will get the uuid of it as response. 
-If the DAT token within the RequestMessage was not valid, the requested element could not be found, a policy restriction was detected, or any other error arrived, the response body will contain a RejectionMessage as *header* and the RejectionReason as *payload*.
+If the DAT token within the RequestMessage was not valid, the requested element could not be found, a policy restriction was detected, or any other error arrived, the response body will contain a RejectionMessage as `header` and the RejectionReason as `payload`.
 
 ![Artifact Request](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/artifact.PNG)
 
 ## IDS Broker Communication
 
 For communication with an IDS broker, four endpoints are provided. 
-- `/register` and `/update`: sends a ConnectorUpdateMessage with the connector's self-description as payload
+- `/register` and `/update`: sends a ConnectorUpdateMessage with the connector's self-description as `payload`
 - `/unregister`: sends a ConnectorUnavailableMessage
-- `/query`: sends a QueryMessage with a SPARQL command as payload
+- `/query`: sends a QueryMessage with a SPARQL command as `payload`
 
 ![Broker Communication Endpoints](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/brokercommunication.PNG)
