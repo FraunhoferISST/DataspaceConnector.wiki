@@ -38,7 +38,7 @@ A proxy may prevent the sending of an HTTP request. Check the [proxy settings](h
  
 **Why do I get the error `PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target`?**
  
-The certificate of the requested URL might not be trustworthy. External URLs are checked against the truststore played at `resources/conf` by the IDS Framework. 
+The certificate of the requested URL might not be trustworthy. External URLs are checked against the truststore placed at `resources/conf` by the IDS Framework. 
 To avoid problems with an externally running instance of the Dataspace Connector, the SSL settings of the external application should either be disabled in the `application.properties`, or its keystore should be replaced by the IDS keystore with the IDS Connector certificate.
 For any other URL, you need to extend your truststore. Have a look at [configuration settings](https://github.com/FraunhoferISST/DataspaceConnector#configurations) for more details.
 
