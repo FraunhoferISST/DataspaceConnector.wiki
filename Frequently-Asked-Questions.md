@@ -34,17 +34,17 @@ As the metadata provide the contract settings, including usage policies, specifi
 
 **Why do I get a `Success: false, Body: empty response` when I try to request an external connector or broker?**
 
-A proxy may prevent the sending of an HTTP request. Check the [proxy settings](Readme.md#proxy) for this. 
+A proxy may prevent the sending of an HTTP request. Check the [proxy settings](https://github.com/FraunhoferISST/DataspaceConnector#proxy) for this. 
  
 **Why do I get the error `PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target`?**
  
 The certificate of the requested URL might not be trustworthy. External URLs are checked against the truststore played at `resources/conf` by the IDS Framework. 
 To avoid problems with an externally running instance of the Dataspace Connector, the SSL settings of the external application should either be disabled in the `application.properties`, or its keystore should be replaced by the IDS keystore with the IDS Connector certificate.
-For any other URL, you need to extend your truststore. Have a look at [configuration settings](#configurations) for more details.
+For any other URL, you need to extend your truststore. Have a look at [configuration settings](https://github.com/FraunhoferISST/DataspaceConnector#configurations) for more details.
 
 **Why do I get a Rejection Message `Rejection Message: Token could not be parsed!`?**
 
-The Dataspace Connector returns this error when the `ids:connectorDeployMode` was set to `idsc:PRODUCTIVE_DEPLOYMENT` without using a valid IDS keystore. Have a look at [configuration settings](#configurations) for more details.
+The Dataspace Connector returns this error when the `ids:connectorDeployMode` was set to `idsc:PRODUCTIVE_DEPLOYMENT` without using a valid IDS keystore. Have a look at [configuration settings](https://github.com/FraunhoferISST/DataspaceConnector#configurations) for more details.
 
 **There is a error (`ERROR TokenManagerService:166 - Something else went wrong:`) thrown in my log every time I am sending an IDS message, although I am getting correct response messages.**
 
