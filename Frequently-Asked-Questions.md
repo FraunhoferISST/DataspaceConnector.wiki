@@ -34,7 +34,7 @@ As the metadata provide the contract settings, including usage policies, specifi
 
 **Why do I get a `Success: false, Body: empty response` when I try to request an external connector or broker?**
 
-A proxy may prevent the sending of an HTTP request. Check the [proxy settings](#proxy) for this. 
+A proxy may prevent the sending of an HTTP request. Check the [proxy settings](Readme.md#proxy) for this. 
  
 **Why do I get the error `PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target`?**
  
