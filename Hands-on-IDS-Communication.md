@@ -1,4 +1,4 @@
-To interact with the running application, the provided [endpoints](#backend-api) at the Swagger UI can be used. In the following, it is explained how to provide data with a connector (from internal and external database) and how to consume this from another one.
+To interact with the running application, the provided [endpoints](https://github.com/FraunhoferISST/DataspaceConnector#backend-api) at the Swagger UI can be used. In the following, it is explained how to provide data with a connector (from internal and external database) and how to consume this from another one.
 
 First of all, the connector provides an endpoint for requesting its self-description. 
 The self-description is returned as JSON-LD string and contains several information about the running connector instance. This includes e.g. the title, the maintainer, the Information Model version, and the resource catalog.
