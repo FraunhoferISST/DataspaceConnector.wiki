@@ -1,6 +1,6 @@
 ## Using different databases
 
-The Dataspace Connector uses Spring Data JPA to set up the database and manage interactions with it. Spring Data JPA supports many well-known relational databases out of the box. Thus the internal H2 can be replaced by e.g. MySQL, PostgreSQL or Oracle databases with minimal effort.
+The Dataspace Connector uses Spring Data JPA to set up the database and manage interactions with it. Spring Data JPA supports many well-known relational databases out of the box. Thus, the internal H2 can be replaced by e.g. MySQL, PostgreSQL or Oracle databases with minimal effort.
 
 To use another database for the Connector, follow these steps:
 
@@ -23,7 +23,7 @@ Keep in mind that when using an external database, the specified database is req
 
 ### Example PostgreSQL
 
-Hereinafter an example on how to use a PostgreSQL database with the Connector will be given. The steps taken are the same for other databases, just with different values.
+Hereinafter, an example on how to use a PostgreSQL database with the Connector will be given. The steps taken are the same for other databases, just with different values.
 
 1. Add PostgreSQL dependency to POM
 
