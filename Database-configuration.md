@@ -1,4 +1,4 @@
-# Using different databases
+## Using different databases
 
 The Dataspace Connector uses Spring Data JPA to set up the database and manage interactions with it. Spring Data JPA supports many well-known relational databases out of the box. Thus the internal H2 can be replaced by e.g. MySQL, PostgreSQL or Oracle databases with minimal effort.
 
@@ -21,7 +21,7 @@ Spring will take care of the rest. The next time you start the Connector, it wil
 Keep in mind that when using an external database, the specified database is required to be running and reachable when starting the Connector, otherwise it will fail. So you will either have to run a database instance locally or, in case of using Docker, add a database container to your setup. Docker images of common databases are freely available.
 
 
-## Example PostgreSQL
+### Example PostgreSQL
 
 Hereinafter an example on how to use a PostgreSQL database with the Connector will be given. The steps taken are the same for other databases, just with different values.
 
@@ -46,7 +46,7 @@ Hereinafter an example on how to use a PostgreSQL database with the Connector wi
 	spring.jpa.database-platform = org.hibernate.dialect.PostgreSQLDialect
 ```
 	
-### Docker	
+#### Docker	
 	
 To run the connector with docker-compose, a PostgreSQL container has to be added to the setup. Therefore, add the following service to the ``docker-compose.yaml:``
 
