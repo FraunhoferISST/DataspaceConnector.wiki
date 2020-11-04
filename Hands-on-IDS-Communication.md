@@ -58,9 +58,9 @@ As for the resources, several endpoints provide CRUD operations for representati
 
 ![Resource Handling Endpoints](https://github.com/FraunhoferISST/Dataspace-Connector/blob/master/images/metadata.PNG)
 
-Further endpoints as `PUT` and `GET` `/contract` can be used to add and update the usage policy of a resource without having to update the whole metadata model.
+Further endpoints as `PUT` and `GET` `/contract` can be used to add and update the usage policy of a resource without having to update the whole metadata model. 
 Since the IDS policy language is rather complicated and it is not trivial to create a valid policy by hand, endpoints are provided to obtain example policies (`POST /example/usage-policy`) 
-or to validate created strings (`POST /example/policy-pattern`).
+or to validate created strings (`POST /example/policy-pattern`). **A resource must have at least one policy.**
 
 ### Step 2: Add Data to the Internal Database
 
