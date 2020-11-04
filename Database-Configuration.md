@@ -16,6 +16,14 @@ To use another database for the Connector, follow these steps:
 * spring.jpa.database-platform
 ```
 
+3. Check what types for large objects your chosen database supports. In some entity classes some fields reference another object and the column definition for the respective fields is set to the value "BLOB" (@Column(columnDefinition = "BLOB")). This type works for H2 but might not be supported in your chosen database. In that case, set the column definition to a supported value. The following classes contain this column definition:
+
+```
+* de.fraunhofer.isst.dataspaceconnector.model.OfferedResource
+* de.fraunhofer.isst.dataspaceconnector.model.RequestedResource
+* de.fraunhofer.isst.dataspaceconnector.model.ResourceMetadata
+```
+
 Spring will take care of the rest. The next time you start the Connector, it will use the newely configured database. If the tables have not been created in the new database, remember to set the property ``'spring.jpa.hibernate.ddl-auto'`` to the value ``'create'`` for the first application start. Spring will generate tables for all entities. For consecutive application starts, the property can be set to ``'update'``, if data should not be lost.	
 
 Keep in mind that when using an external database, the specified database is required to be running and reachable when starting the Connector, otherwise it will fail. So you will either have to run a database instance locally or, in case of using Docker, add a database container to your setup. Docker images of common databases are freely available.
@@ -44,6 +52,12 @@ spring.datasource.driver-class-name = org.postgresql.Driver
 spring.datasource.username = [username]
 spring.datasource.password = [password]
 spring.jpa.database-platform = org.hibernate.dialect.PostgreSQLDialect
+```
+
+3. Change column definition from "BLOB" to "BYTEA", which is supported in Postgres:
+
+```
+@Column(columnDefinition = "BYTEA")
 ```
 	
 #### Docker	
@@ -81,4 +95,10 @@ SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/connectordb
 SPRING_DATASOURCE_USERNAME=connector
 SPRING_DATASOURCE_PASSWORD=12345
 ```
-  
+
+To ensure that the Connector container waits until the Postgres container is ready, before it tries to connect, also add this to the Connector service in ``docker-compose.yaml``:
+
+```
+depends_on:
+  - postgres
+```  
