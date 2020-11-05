@@ -62,6 +62,10 @@ This occurs when there is no data resource with the requested URI saved in the i
 Note that a data resource that contains requested data from another connector is stored as `internal`. If the data consumer connector itself becomes the data provider, the same resource cannot be retrieved by other connectors. 
 If the error still occurs, contact the developer mentioned above.
 
+**After sending an ArtifactRequestMessage, I receive `Metadata could not be saved: null` in the response body.**
+
+This appears when the provider forgot to add a policy (contract) to the resource. As policies are the key aspect of IDS, a resource must have at least one policy.
+
 
 ## Other
 
