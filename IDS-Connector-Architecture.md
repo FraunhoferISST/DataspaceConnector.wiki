@@ -1,5 +1,7 @@
 from [Reference Architecture Model 3.0](https://www.internationaldataspaces.org/wp-content/uploads/2019/03/IDS-Reference-Architecture-Model-3.0.pdf)
 
+**The Dataspace Connector is the execution core container.**
+
 The Connector Architecture uses application container management technology to ensure an isolated and secure environment for individual data services. A data service matches a system which offers an API to store, access or process data. To ensure privacy of sensitive data, data processing should take place as close to the data source as possible. Any data preprocessing (e.g., filtering, anonymization, or analysis) should be performed by Internal Connectors. Only data intended for being made available to other participants should be made visible through External Connectors.
 
 Data Apps are data services encapsulating data processing and/or data transformation functionality bundled as container images for simple installation by application container management.
