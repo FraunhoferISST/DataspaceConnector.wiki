@@ -66,11 +66,11 @@ To run the connector with docker-compose, a PostgreSQL container has to be added
 
 ```
 postgres:
-	image: postgres
-	ports:
-	  - "5432:5432"
-	env_file:
-	  - ./postgres.env
+  image: postgres
+  ports:
+    - "5432:5432"
+  env_file:
+    - ./postgres.env
 ```	
 	  
 In the file ``postgres-params.env`` specify the parameters database name, username and password for the PostgreSQL container:
@@ -102,3 +102,17 @@ To ensure that the Connector container waits until the Postgres container is rea
 depends_on:
   - postgres
 ```  
+
+By default all data in the Postgres container will be lost when running ``docker-compose down``. If you want to keep your data persisted across restarts, add a persistent volume in ``docker-compose.yaml``:
+
+```
+services:
+  postgres:
+    image: postgres
+    volumes:
+      - connector-data:/var/lib/postgresql/data
+```
+```
+volumes:
+  connector-data: {}
+```
