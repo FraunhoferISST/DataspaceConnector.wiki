@@ -5,9 +5,9 @@
 * [FAQ](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Frequently-Asked-Questions): You have encountered an apparently unsolvable problem? Maybe someone else has already found a solution.
 * [Hands on IDS Communication](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Hands-on-IDS-Communication): This page explains how to use the API of the connector.
 * [IDS Connector Architecture](https://github.com/FraunhoferISST/DataspaceConnector/wiki/IDS-Connector-Architecture): Connector information from the reference architecture model at a glance.
-* [Roadmap Description](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description): To ensure developments following the same goal, each aspect of the roadmap is described in more detail.
+* [Roadmap Description](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description): Ensuring developments following the same goal, each aspect of the roadmap is described in more detail.
 * [Software Documentation](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Software-Documentation): For the developers, some software documentation is provided.
-* [Supported Test Classes](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Supported-Test-Classes): Besides the implemented functionalities, tests also play a significant role. Here, you can find more details.
+* [Supported Test Classes](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Supported-Test-Classes): Here, you can find more details about tests.
 * [Usage Control (Patterns)](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Usage-Control-(Patterns)): Usage control as an important aspect of IDS, further details are explained on this page.
 
 ## Roadmap
