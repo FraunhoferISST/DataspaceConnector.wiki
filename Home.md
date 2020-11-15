@@ -1,7 +1,8 @@
 **Welcome to the Dataspace Connector Wiki!** On the right hand side, you can find some detailed information. 
-* [Database Configuration](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Database-Configuration): Next to the built-in database, other, higher performance ones may be integrated. On this page, you can find more details.
+
+* [Database Configuration](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Database-Configuration): On this page, you can find some more details on how to replace the built-in database.
 * [Example JSON Strings](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Example-JSON-Strings): Whether policies or IDS messages, this page shows examples of IDS metadata. 
-* [Frequently Asked Questions](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Frequently-Asked-Questions): You have encountered an apparently unsolvable problem? Maybe someone else has already found a solution.
+* [FAQ](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Frequently-Asked-Questions): You have encountered an apparently unsolvable problem? Maybe someone else has already found a solution.
 * [Hands on IDS Communication](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Hands-on-IDS-Communication): This page explains how to use the API of the connector.
 * [IDS Connector Architecture](https://github.com/FraunhoferISST/DataspaceConnector/wiki/IDS-Connector-Architecture): No idea about IDS or how an IDS Connector is structured? Information from the reference architecture model at a glance.
 * [Roadmap Description](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description): To ensure that the developments all follow the same goal, each aspect of the roadmap is described in more detail.
