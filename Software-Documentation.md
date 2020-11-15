@@ -1,7 +1,5 @@
 ## Class Diagram
 
-### Software Design Patterns
-
 ## Process Diagram
 
 ## Sequence Diagram
