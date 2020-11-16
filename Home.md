@@ -29,8 +29,8 @@
 |       | App (Store) Integration                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Query Broker                                   |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Framework: Integration of IDSCP 2.0            |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
-|       | Concept: Usage Control outside the Connector   |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
-| Q2/20 | Concept: Policy Negotiation and Data Streams   |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
+|       | Concept: Usage Control outside the Connector   | ISST         |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
+| Q2/20 | Concept: Policy Negotiation and Data Streams   | ISST         |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Routing for Streaming (e.g. Apache Flink)      |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Usage Control Extension                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | - PIP Integration                              |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
