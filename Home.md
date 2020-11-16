@@ -33,28 +33,3 @@
 |       | Support ParIS                                  |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-paris)      |
 |       | Support Vocabulary Provider                    |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-vocabulary-provider)      |
 |       | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management)      |
-
-### Tasks without Scheduling
-
-|       | Task                                           | Responsible | Status      | Description |
-|-------|------------------------------------------------|-------------|-------------|-------------|
-|       | Extend Routing (e.g. Apache Spark/Kafka)       |             |             |             |
-|       | Nukleus Integration                            | ISST        |             |             |
-|       | Integration of Hyperscaler (e.g. AWS)          |             |             |             |
-|       | Creating System Apps (e.g. OPC UA Adapter)     |             |             |             |
-|       | Scalable Authentication                        |             |             |             |
-|       | Data Manipulation & Analysis (App Integration) |             |             |             |
-|       | Blockchain                                     |             |             |             |
-|       | Support Data Streaming           |             |             |             |
-
-### Unassigned Requirements
-
-|       | Task                                           | Responsible | Status      | Description |
-|-------|------------------------------------------------|-------------|-------------|-------------|
-|       | Scaling                                        |             |             |             |
-|       | - Huge Datasets                                |             |             |             |
-|       | - Much Datasets                                |             |             |             |
-|       | - Parallel Data Processing                     |             |             |             |
-|       | - Parallel Message Processing                  |             |             |             |
-|       | - Asynchrone Message Handling                  |             |             |             |
-|       | Security: Integrity Check                      |             |             |             |
