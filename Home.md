@@ -24,6 +24,7 @@
 |       | IDS-LDP Integration                            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Automatic Testing                              |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Software Documentation                         |             | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
+|       | External       Logging                         |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 | Q1/20 | Routing (e.g. Apache Camel)                    |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | App (Store) Integration                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
 |       | Query Broker                                   |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description)      |
