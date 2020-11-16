@@ -28,14 +28,8 @@
 | Q1/21 | Routing (e.g. Apache Camel)                    |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#routing-eg-apache-camel)      |
 |       | App (Store) Integration                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#app-store-integration)      |
 |       | Query Broker                                   |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#query-broker)      |
-|       | Framework: Integration of IDSCP 2.0            |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#framework-integration-of-idscp-20)      |
-|       | Concept: Usage Control outside the Connector   | ISST         |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#concept-usage-control-outside-the-connector)      |
-| Q2/21 | Concept: Policy Negotiation and Data Streams   | ISST         |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#concept-policy-negotiation-and-data-streams)      |
-|       | Routing for Streaming (e.g. Apache Flink)      |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#routing-for-streaming-eg-apache-flink)      |
+|       | Integration of IDSCP 2.0            |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#integration-of-idscp-20)      |
 |       | Usage Control Extension                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#usage-control-extension)      |
-|       | - PIP Integration                              |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#pip-integration)      |
-|       | - More Patterns                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#more-patterns)      |
-|       | - Pattern Combination                          |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#pattern-combination)      |
 |       | Support ParIS                                  |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-paris)      |
 |       | Support Vocabulary Provider                    |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-vocabulary-provider)      |
 |       | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management)      |
@@ -51,6 +45,7 @@
 |       | Scalable Authentication                        |             |             |             |
 |       | Data Manipulation & Analysis (App Integration) |             |             |             |
 |       | Blockchain                                     |             |             |             |
+|       | Support Data Streaming           |             |             |             |
 
 ### Unassigned Requirements
 
