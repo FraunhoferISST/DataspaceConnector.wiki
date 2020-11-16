@@ -40,23 +40,11 @@
 ## Query Broker
 
 
-## Framework: Integration of IDSCP 2.0
-
-
-## Concept: Usage Control outside the Connector
-
-
-## Concept: Policy Negotiation and Data Streams
-
-
-## Routing for Streaming (e.g. Apache Flink)
+## Integration of IDSCP 2.0
 
 
 ## Usage Control Extension
 
-### PIP Integration
-### More Patterns
-### Pattern Combination
 
 ## Support ParIS
 
