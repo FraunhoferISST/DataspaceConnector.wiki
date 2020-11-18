@@ -1,3 +1,13 @@
+## Architecture
+
+### Connector Architecture
+
+<img src="https://github.com/FraunhoferISST/DataspaceConnector/blob/master/images/connector_architecture.png" alt="Connector Architecture" width="600"/>
+
+### Network Architecture
+
+<img src="https://github.com/FraunhoferISST/DataspaceConnector/blob/master/images/network_architecture.png" alt="Network Architecture" width="500"/>
+
 ## Class Diagram
 
 ## Process Diagram
