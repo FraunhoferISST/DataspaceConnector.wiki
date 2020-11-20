@@ -41,18 +41,18 @@ A representation can be added by using the endpoint `POST /admin/api/resources/r
 {
   "type": "json",
   "byteSize": 105,
-  "sourceType": "http-get",
+  "name": "name",
   "source": {
+    "type": "http-get",
     "url": "https://samples.openweathermap.org/data/2.5/weather?lat=35&lon=139&appid=439d4b804bc8187953eb36d2a8c26a02",
     "username": "-",
-    "password": "-",
-    "system": "Open Weather Map API"
+    "password": "-"
   }
 }
 ```
 
-The attributes `type` and `byteSize` give detailed information about the data source. The `sourceType` and `source`
-contain details for the data providing connector how to retrieve the data from connected backend systems or existing APIs (as Open Weather in the example).
+The attributes `type`, `byteSize`, and `name` give detailed information about the data source. The `source`
+contains details for the data providing connector how to retrieve the data from connected backend systems or existing APIs (as Open Weather in the example).
 
 As for the resources, several endpoints provide CRUD operations for representations.
 
