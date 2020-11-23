@@ -30,7 +30,7 @@ If no simple GET endpoint (as implemented) is available in the backend, another 
 
 **Why do I have to provide a validation key when submitting a data request?**
 
-As the metadata provide the contract settings, including usage policies, specifing the data usage, it is important that the data provider can actively request and process it. 
+As the metadata provide the contract settings, including usage policies, specifing the data usage, it is important that the data consumer can actively request and process it. 
 
 **Why do I get a `Success: false, Body: empty response` when I try to request an external connector or broker?**
 
