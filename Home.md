@@ -14,7 +14,7 @@
 
 |       | Task                                           | Responsible | Status      | Description |
 |-------|------------------------------------------------|-------------|-------------|-------------|
-| Q4/20 | Ids-ready Test                                 | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-audit)      |
+| Q4/20 | Ids-ready Test                                 | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-test)      |
 |       | Config Manager Integration                     | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#config-manager-integration)      |
 |       | GUI Development                                | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#gui-development)      |
 |       | Basic Policy Negotiation                       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#basic-policy-negotiation)      |
