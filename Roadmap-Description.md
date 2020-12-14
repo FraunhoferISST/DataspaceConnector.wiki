@@ -22,16 +22,21 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 ## Database Improvement
 
 
-## IDS-LDP Integration
+## Logging
 
+**AUD 01 Access control logging**: Connector logs each access control decision in the form of an integrity protected log entry in its domain.
 
-## Automatic Testing
+**AUD 02 Data access logging**: Connector logs every access to data in the form of an integrity protected entry in its domain.
 
+**AUD 03 Configuration changes logging**: Connector logs any changes made to its configuration in the form of integrity protected entries in its domain.
 
-## Software Documentation
+**CR 2.8 Auditable events**: The component shall provide the capability to generate audit records relevant to security for the following categories: a) access control; b) request errors; c) control system events; d) backup and restore event; e) configuration changes; and f) audit log events.  Individual audit records shall include:  g) timestamp; h) source (originating device, software process or human user account); i) category; j) type; k) event ID; and l) event result.
 
+**CR 2.9 Audit storage capacity**: The component shall a) provide the capability to allocate audit record storage capacity according to commonly recognized recommendations for log management; and b) provide mechanisms to protect against a failure of the component when it reaches or exceeds the audit storage capacity.
 
-## External Logging
+**CR 2.10 Response to audit processing failures**: The component shall a) provide the capability to protect against the loss of essential services and functions in the event of an audit processing failure; and b) provide the capability to support appropriate actions in response to an audit processing failure according to commonly accepted industry practices and recommendations.
+
+**CR 2.11 Timestamps**: The component shall provide the capability to create timestamps (including date and time) for use in audit records.
 
 
 ## Routing (e.g. Apache Camel)
@@ -39,11 +44,26 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 ## App (Store) Integration
 
+CR 3.4 Software and information integrity: Components shall provide the capability to perform or support integrity checks on software, configuration and other information as well as the recording and reporting of the results of these checks or be integrated into a system that can perform or support integrity checks.
+
+OS 01 Container support: Connector supports installation and execution of containers.
+
+
+
+
+
+## Network Support
+
+
+
 
 ## Query Broker
 
 
 ## Integration of IDSCP 2.0
+
+
+## IDS-LDP Integration
 
 
 ## Usage Control Extension
@@ -56,3 +76,70 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 
 ## User Management
+
+
+## Update Support
+
+**NDR 3.10 Support for updates**: Network devices shall support the ability to be updated and upgraded.
+
+
+## Software Tests
+
+**T_CA.1 Test coverage analysis**: The test coverage analysis shall show a complete correspondence between the component’s interfaces and the tests in the test documentation.
+
+**T_CA.2 Test procedures for subsystems**: The test procedures shall contain descriptions of the security-related subsystem behavior and interaction that are tested.
+
+**T_TD.1 Test documentation**: The test documentation shall include scenarios for performing each test, expected test results and actual test results.
+
+**T_TD.2 Test configuration**: The test configuration shall be consistent with the configuration list (S_CM.6).
+
+**T_TD.3 Ordering Dependencies**: The test documentation shall provide sufficient instructions for any ordering dependencies of the tests.
+
+
+## Software Documentation
+
+**D_AD.1 Secure initialization**: The development documentation shall include an architectural description stating how the component preserves security during initialization, i.e. how an initial secure state is reached.
+
+**D_AD.2 Tamper protection**: The development documentation shall include an architectural description stating how the component is able to protect itself from tampering by untrusted active entities.
+
+**D_AD.3 Security-enforcing mechanisms**: The development documentation shall include an architectural description containing an analysis that adequately describes how the security-enforcing mechanisms of the component cannot be bypassed.
+
+**D_IS.1 Interface purpose and usage**: The development documentation shall include an interface specification stating the purpose of and method of use for each interface of the component.
+
+**D_IS.2 Interface parameters**: The development documentation shall include an interface specification completely and accurately describing all parameters associated with every interface.
+
+**D_DD.1 Subsystem structure**: The development documentation shall include a design description stating the structure of the entire component in terms of subsystems.
+
+**G_AP.1 Acceptance procedures**: The developer shall provide a guidance documentation describing the acceptance procedures, i.e. the steps necessary for secure acceptance of the component by the end user.
+
+**G_AP.2 Installation procedures**: The developer shall provide a guidance documentation describing the installation procedures, i.e. the steps necessary for secure installation of the component and the secure preparation of the operational environment.
+
+**G_OG.1 Interface usage for each user role**: The developer shall provide an operational user guidance describing for each user role, the secure use of the available interfaces provided by the component.
+
+**G_OG.2 Possible modes of operation**: The operational user guidance shall identify all possible modes of operation of the component (including, if applicable, operation following failure or operational error), their consequences and implications for maintaining secure operation.
+
+**S_DL.1 Secure delivery**: The delivery documentation shall describe all procedures that are necessary to maintain security when distributing versions of the component or parts of it to the consumer.
+
+
+## Exception Handling
+
+**CR 3.7 Error handling:** Components shall identify and handle error conditions in a manner that does not provide information that could be exploited by adversaries to attack the connector.
+
+
+## Code Quality Improvements
+
+**S_CM.1 Unique component reference**: The component shall be labelled with a unique reference.
+
+**S_CM.2 Consistent usage of component reference**: The component shall be labelled with a unique reference.
+
+**S_CM.6 (1) Configuration list content (1)**: The configuration list shall include the following set of items: a) the component itself; b) the evaluation evidence required for the evaluation.
+
+**S_CM.7 Unique identification based on configuration list**: The configuration list shall uniquely identify each configuration item.
+
+**S_CM.8 Developer Information**: The configuration list shall indicate the developer of each security functionality relevant configuration item.
+
+**S_FR.1 Tracking of reported security flaws**: The flaw remediation procedures shall describe the procedures used to track all reported security flaws in each release of the component.
+
+**S_FR.2 Security flaw description**: The application of the flaw remediation procedures shall produce a description of each security flaw in terms of its nature and effects.
+
+**S_FR.3 Status of corrective measures**: The application of flaw remediation procedures shall identify the status of finding a correction to each security flaw.
