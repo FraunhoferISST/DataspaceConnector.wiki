@@ -44,12 +44,21 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 ## App (Store) Integration
 
-CR 3.4 Software and information integrity: Components shall provide the capability to perform or support integrity checks on software, configuration and other information as well as the recording and reporting of the results of these checks or be integrated into a system that can perform or support integrity checks.
+**OS 01 Container support**: Connector supports installation and execution of containers.
 
-OS 01 Container support: Connector supports installation and execution of containers.
+**APS 01 App signature**: Connector supports only apps possessing a valid signature. This signature is the signed check sum of the software artefact, which was created by means of a private key of the app publisher.
 
+**APS 02 App signature verification**: Connector verifies signature after app was downloaded and before it is installed, and before every execution of app. Public key of app publisher is contained in an X.509v3 certificate signed by a Certification Authority accepted by data provider and data consumer.
 
+**APS 05 App installation**: Connector supports apps delivered and installed as independent software containers (i.e. apps bring along possible dependencies of e.g. software modules themselves and can be used irrespective of Connector’s configuration).
 
+**APS 06 App Store**: Connector receives apps from a central app store.
+
+**CR 3.4 Software and information integrity**: Components shall provide the capability to perform or support integrity checks on software, configuration and other information as well as the recording and reporting of the results of these checks or be integrated into a system that can perform or support integrity checks.
+
+**NDR 2.4 Mobile code**: In the event that a network device utilizes mobile code technologies, the network device shall provide the capability to enforce a security policy for the usage of mobile code technologies. The security policy shall allow, at a minimum, the following actions for each mobile code technology used on the network device:  a) Control execution of mobile code; b) control which users (human, software process, or device) are allowed to transfer mobile code to/from the network device; and c) control the code execution based upon integrity checks on mobile code and prior to the code being executed.
+
+**NDR 3.2 Protection from malicious code**: The network device shall provide for protection from malicious code.
 
 
 ## Network Support
