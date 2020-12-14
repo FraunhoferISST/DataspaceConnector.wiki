@@ -78,6 +78,8 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 ## Query Broker
 
+**BRK 01 Broker service inquiries**: Connector supports broker service inquiries by means of browsing self-descriptions of Connectors registered there.
+
 
 ## Integration of IDSCP 2.0
 
