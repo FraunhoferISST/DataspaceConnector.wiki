@@ -12,24 +12,26 @@
 
 ## Roadmap
 
-|       | Task                                           | Responsible | Status      | Description |
-|-------|------------------------------------------------|-------------|-------------|-------------|
-| Q4/20 | Ids-ready Test                                 | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-test)      |
-|       | Config Manager Integration                     | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#config-manager-integration)      |
-|       | GUI Development                                | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#gui-development)      |
+| Timeline | Task                                        | Responsible | Status      | Description |
+|:------|:-----------------------------------------------|:------------|:------------|:------------|
+| Q4/20 | Ids-ready Test                                 | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-test)      |
+|       | Config Manager Integration                     | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#config-manager-integration)      |
+|       | GUI Development                                | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#gui-development)      |
 |       | Basic Policy Negotiation                       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#basic-policy-negotiation)      |
-|       | Clearing House Integration                     | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#clearing-house-integration)      |
+|       | Basic Clearing House Integration               | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#clearing-house-integration)      |
 |       | Connector Orchestration in Kubernetes          |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#connector-orchestration-in-kubernetes)      |
-|       | Database Improvement                           |             | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement)      |
-|       | IDS-LDP Integration                            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ldp-integration)      |
-|       | Automatic Testing                              |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#automatic-testing)      |
-|       | Software Documentation                         |             | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-documentation)      |
-|       | External       Logging                         |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#external-logging)      |
+|       | Database Improvement                           | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement)      |
+|       | External       Logging                         | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#external-logging)      |
+|       | Configurable Configuration                         | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#configurable-configuration)      |
 | Q1/21 | Routing (e.g. Apache Camel)                    |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#routing-eg-apache-camel)      |
 |       | App (Store) Integration                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#app-store-integration)      |
 |       | Query Broker                                   |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#query-broker)      |
 |       | Integration of IDSCP 2.0            |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#integration-of-idscp-20)      |
+|       | IDS-LDP Integration                            |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ldp-integration)      |
 | Q2/21 | Usage Control Extension                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#usage-control-extension)      |
 |       | Support ParIS                                  |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-paris)      |
 |       | Support Vocabulary Provider                    |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-vocabulary-provider)      |
+|       | Extended      Clearing House Integration       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#clearing-house-integration)      |
 |       | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management)      |
+| not scheduled | Automatic Testing                              |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#automatic-testing)      |
+|        | Software Documentation                         |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-documentation)      |
