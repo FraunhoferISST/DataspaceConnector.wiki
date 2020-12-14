@@ -63,7 +63,17 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 ## Network Support
 
+**CR 7.3 Control system backup**: The component shall provide the capability to participate in system level backup operations in order to safeguard the component state (user- and system-level information). The backup process shall not affect the normal component operations.
 
+**CR 7.4 Control system recovery and reconstitution**: The component shall provide the capability to recovered and reconstitute to a known secure state after a disruption or failure.
+
+**CR 7.6 Network and security configuration settings**: The component shall provide the capability to be configured according to recommended network and security configurations as described in guidelines provided by the control system supplier. The component shall provide an interface to the currently deployed network and security configuration settings.
+
+**CR 7.7 Least functionality**: The component shall provide the capability to specifically restrict the use of unnecessary functions, ports, protocols and/or services.
+
+**NDR 1.13 Access via untrusted networks**: The network device supporting device access into a network shall provide the capability to monitor and control all methods of access to the network device via untrusted networks.
+
+**NDR 5.2 Zone boundary protection**: A network device at a zone boundary shall provide the capability to monitor and control communications at zone boundaries to enforce the compartmentalization defined in the risk-based zones and conduits model.
 
 
 ## Query Broker
