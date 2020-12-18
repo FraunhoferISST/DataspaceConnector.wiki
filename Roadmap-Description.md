@@ -4,11 +4,11 @@ The test for the IDS-ready label comprises different requirements, which are ass
 
 ## Config Manager Integration
 
-The Configuration Manager (CM) will provide a user-friendly interaction with the Dataspace Connector's endpoints by using a GUI. For compatibility, some further endpoints may need to be implemented and the structure of individual functionalities has to be modularized. The CM's source code can be found [here](https://github.com/fkie/ids-configmanager-ui).
+The Configuration Manager (CM) will provide a user-friendly interaction with the Dataspace Connector's endpoints by using a GUI. For compatibility, some further endpoints may need to be implemented and the structure of individual functionalities has to be modularized. 
 
 ## GUI Development
 
-For now, providing a GUI with using the Configuration Manager has no impact on the Dataspace Connector's implementation. Nevertheless, when creating endpoints, it is important to keep in mind that the user should be able to make small adjustments via the GUI.
+For now, providing a GUI with using the Configuration Manager has no impact on the Dataspace Connector's implementation. Nevertheless, when creating endpoints, it is important to keep in mind that the user should be able to make small adjustments via the GUI. The GUI's source code can be found [here](https://github.com/fkie/ids-configmanager-ui).
 
 ## Basic Policy Negotiation
 
