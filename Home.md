@@ -53,6 +53,8 @@ Responsible for this are: @juliapampus, @brianjahnke, @ronjaquensel.
 
 ### Open Topics
 
+Here, terms and topics can be collected whose implementation and integration can be discussed if required.
+
 * [GUI Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#gui-development)
-* Support of Amazon S3
+* Integration of hyperscalers: e.g. Amazon S3/AWS
 * Query Languages: https://partiql.org/
