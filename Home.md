@@ -24,7 +24,7 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 | 1     | Logging                                        | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#logging) | ongoing topic |
 | 2     | Code Quality Improvements                     | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements) | ongoing topic |
 | 3     | Network Support                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#network-support) |  |
-| 2     | Configurable Configuration                         | IOSB-AST   | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#configurable-configuration) | postponed to Q1/21 |
+| 2     | Configurable Configuration                         | IOSB-AST   | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#configurable-configuration) |  |
 | 2     | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management) |  |
 | 3     | Update Support                                 |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#update-support) |  |
 | 2     | Software Tests                                 |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-tests) |  |
@@ -45,7 +45,7 @@ Responsible for this are: @juliapampus, @brianjahnke, @ronjaquensel.
 |       | Query Broker                                   | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#query-broker) |   |
 |       | Integration of IDSCP 2.0                       | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#integration-of-idscp-20) |   |
 |       | IDS-LDP Integration                            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ldp-integration) |   |
-|       | Basic Clearing House Integration               | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#clearing-house-integration) | postponed to Q1/21, waiting for IMv4 integration of CH |
+|       | Basic Clearing House Integration               | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#clearing-house-integration) | postponed to Q1/21, waiting for IMv4 integration in CH |
 | Q2/21 | Usage Control Extension                        | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#usage-control-extension) |   |
 |       | Support ParIS                                  | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-paris) |   |
 |       | Support Vocabulary Provider                    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#support-vocabulary-provider) |   |
