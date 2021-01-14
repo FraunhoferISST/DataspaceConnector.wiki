@@ -8,9 +8,12 @@ The Configuration Manager (CM) will provide a user-friendly interaction with the
 
 ## GUI Development
 
-For now, providing a GUI with using the Configuration Manager has no impact on the Dataspace Connector's implementation. Nevertheless, when creating endpoints, it is important to keep in mind that the user should be able to make small adjustments via the GUI. The GUI's source code can be found [here](https://github.com/fkie/ids-configmanager-ui).
+For now, providing a GUI with using the CM has no impact on the Dataspace Connector's implementation. Nevertheless, when creating endpoints, it is important to keep in mind that the user should be able to make small adjustments via the GUI. The GUI's source code can be found [here](https://github.com/fkie/ids-configmanager-ui).
+
+We are open for any developments regarding a separate GUI for the Dataspace Connector. This would directly interact with the connector endpoints without using the CM.
 
 ## Basic Policy Negotiation
+
 
 
 ## Clearing House Integration
@@ -38,8 +41,8 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 **CR 2.11 Timestamps**: The component shall provide the capability to create timestamps (including date and time) for use in audit records.
 
-
 ## Routing (e.g. Apache Camel)
+
 
 
 ## App (Store) Integration
@@ -60,7 +63,6 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 **NDR 3.2 Protection from malicious code**: The network device shall provide for protection from malicious code.
 
-
 ## Network Support
 
 **CR 7.3 Control system backup**: The component shall provide the capability to participate in system level backup operations in order to safeguard the component state (user- and system-level information). The backup process shall not affect the normal component operations.
@@ -75,11 +77,9 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 **NDR 5.2 Zone boundary protection**: A network device at a zone boundary shall provide the capability to monitor and control communications at zone boundaries to enforce the compartmentalization defined in the risk-based zones and conduits model.
 
-
 ## Query Broker
 
 **BRK 01 Broker service inquiries**: Connector supports broker service inquiries by means of browsing self-descriptions of Connectors registered there.
-
 
 ## Integration of IDSCP 2.0
 
@@ -98,11 +98,27 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 
 ## User Management
 
+**CR 1.1 (1) Unique identification and authentication**: The component shall provide the capability to uniquely identify and authenticate all human users.
+
+**CR 1.3 Account management**: The component shall provide the capability to support the management of all accounts directly or integrated into a system that manages accounts according to IEC 62443‑3‑3 SR 1.3.
+
+**CR 1.10 Authenticator feedback**: When a component provides an authentication capability, the component shall provide the capability to obscure feedback of authentication information during the authentication process.
+
+**CR 1.11 Unsuccessful login attempts**: When a component provides an authentication capability, the component shall provide the capability to:  a) enforce a limit of a configurable number of consecutive invalid access attempts by any user (human, software process or device) during a configurable time period; and b) deny access for a specified period of time or until unlocked by an administrator when this limit has been reached. An administrator may unlock an account prior to the expiration of the timeout period.
+
+**CR 2.5 Session lock**: If a component provides a human user interface, whether accessed locally or via a network, the component shall provide the capability a) to protect against further access by initiating a session lock after a configurable time period of inactivity or by manual initiation by the user (human, software process or device); and  b) for the session lock to remain in effect until the human user who owns the session, or another authorized human user, re-establishes access using appropriate identification and authentication procedures.
+
+**CR 2.12 Non-repudiation**: If a component provides a human user interface, the component shall provide the capability to determine whether a given human user took a particular action. Control elements that are not able to support such capability shall be listed in component documents.
+
+**CR 3.8 Session integrity**: The component shall provide mechanisms to protect the integrity of communications sessions including: a) the capability to invalidate session identifiers upon user logout or other session termination (including browser sessions); b) the capability to generate a unique session identifier for each session and recognize only session identifiers that are system-generated; and c) the capability to generate unique session identifiers with commonly accepted sources of randomness.
+
+**CR 4.1 Information confidentiality**: The component shall a) provide the capability to protect the confidentiality of information at rest for which explicit read authorization is supported; and b) support the protection of the confidentiality of information in transit as defined in IEC 62443-3-3 SR 4.1.
+
+**CR 6.1 Audit log accessibility**: The component shall provide the capability for authorized humans and/or tools to access audit logs on a read-only basis.
 
 ## Update Support
 
 **NDR 3.10 Support for updates**: Network devices shall support the ability to be updated and upgraded.
-
 
 ## Software Tests
 
@@ -115,7 +131,6 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 **T_TD.2 Test configuration**: The test configuration shall be consistent with the configuration list (S_CM.6).
 
 **T_TD.3 Ordering Dependencies**: The test documentation shall provide sufficient instructions for any ordering dependencies of the tests.
-
 
 ## Software Documentation
 
@@ -140,7 +155,6 @@ For now, providing a GUI with using the Configuration Manager has no impact on t
 **G_OG.2 Possible modes of operation**: The operational user guidance shall identify all possible modes of operation of the component (including, if applicable, operation following failure or operational error), their consequences and implications for maintaining secure operation.
 
 **S_DL.1 Secure delivery**: The delivery documentation shall describe all procedures that are necessary to maintain security when distributing versions of the component or parts of it to the consumer.
-
 
 ## Exception Handling
 
