@@ -93,6 +93,7 @@ To support higher security profiles, the IDSCP 2.0 communication library is inte
 
 ## Support ParIS
 
+In order to provide additional information about the IDS participants, the DSC needs the connection of the ParIS provided by the Fraunhofer IAIS.
 
 ## Support Vocabulary Provider
 
