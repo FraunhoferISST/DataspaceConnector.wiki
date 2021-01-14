@@ -83,6 +83,7 @@ We are open for any developments regarding a separate GUI for the Dataspace Conn
 
 ## Integration of IDSCP 2.0
 
+To support higher security profiles, the IDSCP 2.0 communication library is integrated into the framework used by the DSC. Possibly some modifications of the DSC will be necessary.
 
 ## IDS-LDP Integration
 
@@ -95,6 +96,7 @@ We are open for any developments regarding a separate GUI for the Dataspace Conn
 
 ## Support Vocabulary Provider
 
+For the integration of user-specific vocabularies for data description, the Vocabulary Provider VoCol will be integrated. 
 
 ## User Management
 
@@ -159,7 +161,6 @@ We are open for any developments regarding a separate GUI for the Dataspace Conn
 ## Exception Handling
 
 **CR 3.7 Error handling:** Components shall identify and handle error conditions in a manner that does not provide information that could be exploited by adversaries to attack the connector.
-
 
 ## Code Quality Improvements
 
