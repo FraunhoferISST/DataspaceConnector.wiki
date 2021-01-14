@@ -12,6 +12,27 @@
 
 ## Roadmap
 
+### Core-Functionality
+
+| Timeline | Task                                        | Responsible | Status      | Description | Note        |
+|:------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
+| Q4/20 | Connector Orchestration in Kubernetes          | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#connector-orchestration-in-kubernetes) | modifications have been made, ongoing topic |
+|       | Database Improvement                           | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement) | further improvements/extensions are welcome |
+|       | Exception Handling                             | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#exception-handling) | ongoing process |
+|       | Logging                                        | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#logging) | ongoing process |
+|        | Code Quality Improvements                     | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements) | ongoing process |
+| Q1/21 | Network Support                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#network-support) |  |
+|       | Configurable Configuration                         | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#configurable-configuration) | postponed to Q1/21 |
+| Q2/21 | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management) |  |
+|       | Update Support                                 |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#update-support) |  |
+| not scheduled | Software Tests                         |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-tests) |  |
+|        | Software Documentation                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-documentation) |  |
+
+### IDS-Functionality
+
+The implementation of the following requirements primarily focuses on IDS developments. 
+Responsible for this are: @juliapampus, @brianjahnke, @ronjaquensel.
+
 | Timeline | Task                                        | Responsible | Status      | Description |
 |:------|:-----------------------------------------------|:------------|:------------|:------------|
 | Q4/20 | Ids-ready Test                                 | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-test)      |
@@ -39,3 +60,7 @@
 | not scheduled | Software Tests                         |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-tests)      |
 |        | Software Documentation                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-documentation)      |
 |        | Code Quality Improvements                     |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements)      |
+
+### Open Topics
+
+* [GUI Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#gui-development)
