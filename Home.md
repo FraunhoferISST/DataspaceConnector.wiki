@@ -10,6 +10,7 @@
 * [Supported Test Classes](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Supported-Test-Classes): Here, you can find more details about tests.
 * [Usage Control (Patterns)](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Usage-Control-(Patterns)): Usage control is an important aspect of IDS, further details are explained on this page.
 
+
 ## Roadmap
 
 ### Core-Functionality
@@ -18,17 +19,13 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 
 | Priority | Task                                        | Responsible | Status      | Description | Note        |
 |-------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
-| 2     | Connector Orchestration in Kubernetes          | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#connector-orchestration-in-kubernetes) | modifications have been made, ongoing topic |
-| 2     | Database Improvement                           | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement) | potentially ongoing topic |
-| 1     | Exception Handling                             | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#exception-handling) | ongoing topic |
-| 1     | Logging                                        | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#logging) | ongoing topic |
-| 2     | Code Quality Improvements                     | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements) | ongoing topic |
 | 3     | Network Support                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#network-support) |  |
 | 2     | Configurable Configuration                         | IOSB-AST   | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#configurable-configuration) |  |
 | 2     | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management) |  |
 | 3     | Update Support                                 |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#update-support) |  |
 | 2     | Software Tests                                 |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-tests) |  |
 | 1      | Software Documentation                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#software-documentation) |  |
+| 3      | Amazon   AWS                                  |             | open        |  |  |
 
 ### IDS-Functionality
 
@@ -37,9 +34,6 @@ Responsible for this are: @juliapampus, @brianjahnke, @ronjaquensel.
 
 | Timeline | Task                                        | Responsible | Status      | Description | Note        |
 |:------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
-| Q4/20 | Ids-ready Test                                 | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-test) |   |
-|       | Config Manager Integration                     | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#config-manager-integration) |   |
-|       | Basic Policy Negotiation                       | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#basic-policy-negotiation) |   |
 | Q1/21 | Routing (e.g. Apache Camel)                    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#routing-eg-apache-camel) |   |
 |       | App (Store) Integration                        | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#app-store-integration) |   |
 |       | Query Broker                                   | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#query-broker) |   |
@@ -56,7 +50,7 @@ Responsible for this are: @juliapampus, @brianjahnke, @ronjaquensel.
 Here, we will collect terms and topics whose implementation and integration can be discussed if required.
 
 * [GUI Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#gui-development)
-* Integration of hyperscalers: e.g. Amazon S3/AWS
+* Integration of hyperscalers
 * Query Languages: https://partiql.org/
 
 From the ids-ready concept:
@@ -67,3 +61,26 @@ From the ids-ready concept:
 * **CR 3.5 Input validation**: The component shall validate the syntax, length and content of any input data that is used as an industrial process control input or input via external interfaces that directly impacts the action of the component.
 * **CR 3.6 Deterministic output**: Components that physically or logically connect to an automation process shall provide the capability to set outputs to a predetermined state if normal operation as defined by the component supplier cannot be maintained.
 * **NDR 1.6 Wireless Access Management**: A network device supporting wireless access management shall provide the capability to identify and authenticate all users (humans, software processes or devices) engaged in wireless communication.
+
+
+## Supported Features
+
+Already implemented functionality.
+
+### Core-Functionality
+
+| Priority | Task                                        | Responsible | Status      | Description | Note        |
+|-------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
+| 2     | Connector Orchestration in Kubernetes          | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#connector-orchestration-in-kubernetes) | modifications have been made, ongoing topic |
+| 2     | Database Improvement                           | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement) | potentially ongoing topic |
+| 1     | Exception Handling                             | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#exception-handling) | ongoing topic |
+| 1     | Logging                                        | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#logging) | ongoing topic |
+| 2     | Code Quality Improvements                     | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements) | ongoing topic |
+
+### IDS-Functionality
+
+| Timeline | Task                                        | Responsible | Status      | Description | Note        |
+|:------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
+| Q4/20 | Ids-ready Test                                 | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#ids-ready-test) |   |
+|       | Config Manager Integration                     | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#config-manager-integration) |   |
+|       | Basic Policy Negotiation                       | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#basic-policy-negotiation) |   |
