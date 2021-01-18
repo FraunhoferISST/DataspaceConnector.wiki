@@ -19,6 +19,7 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 
 | Priority | Task                                        | Responsible | Status      | Description | Note        |
 |-------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
+| 2     | Connector Orchestration in Kubernetes          | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#connector-orchestration-in-kubernetes) | modifications have been made |
 | 3     | Network Support                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#network-support) |  |
 | 2     | Configurable Configuration                         | IOSB-AST   | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#configurable-configuration) |  |
 | 2     | User Management                                |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#user-management) |  |
@@ -65,17 +66,16 @@ From the ids-ready concept:
 
 ## Supported Features
 
-Already implemented functionality.
+Already implemented features.
 
 ### Core-Functionality
 
 | Priority | Task                                        | Responsible | Status      | Description | Note        |
 |-------|:-----------------------------------------------|:------------|:------------|:------------|:------------|
-| 2     | Connector Orchestration in Kubernetes          | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#connector-orchestration-in-kubernetes) | modifications have been made, ongoing topic |
-| 2     | Database Improvement                           | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement) | potentially ongoing topic |
-| 1     | Exception Handling                             | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#exception-handling) | ongoing topic |
-| 1     | Logging                                        | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#logging) | ongoing topic |
-| 2     | Code Quality Improvements                     | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements) | ongoing topic |
+| 2     | Database Improvement                           | ISST        | done        | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#database-improvement) |  |
+| 1     | Exception Handling                             | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#exception-handling) |  |
+| 1     | Logging                                        | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#logging) |  |
+| 2     | Code Quality Improvements                     | ISST        | done       | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/Roadmap-Description#code-quality-improvements) |  |
 
 ### IDS-Functionality
 
