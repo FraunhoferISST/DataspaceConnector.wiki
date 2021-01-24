@@ -1,31 +1,188 @@
-## Resources
+# Example JSON Strings
+
+## Connector
+
+### Configuration
 
 ```
 {
-  "title": "Sample Resource",
-  "description": "This is an example resource containing weather data.",
-  "keywords": [
-    "weather",
-    "data",
-    "sample"
-  ],
-  "owner": "https://openweathermap.org/",
-  "license": "http://opendatacommons.org/licenses/odbl/1.0/",
-  "version": "1.0",
-  "representations": [{
-    "type": "json",
-    "byteSize": 105,
-    "name": "name",
-    "source": {
-       "type": "http-get",
-       "url": "https://samples.openweathermap.org/data/2.5/weather?lat=35&lon=139&appid=439d4b804bc8187953eb36d2a8c26a02",
-       "username": "-",
-       "password": "-"
-    }
-  }]
+  "@context" : {
+    "ids" : "https://w3id.org/idsa/core/",
+    "idsc" : "https://w3id.org/idsa/code/"
+  },
+  "@type" : "ids:ConfigurationModel",
+  "@id" : "https://w3id.org/idsa/autogen/configurationModel/2ead2f4c-7569-462b-8db9-ea7bef7ed152",
+  "ids:connectorStatus" : {
+    "@id" : "idsc:CONNECTOR_ONLINE"
+  },
+  "ids:connectorProxy" : [ {
+    "@type" : "ids:Proxy",
+    "@id" : "https://w3id.org/idsa/autogen/proxy/8787228d-38ad-437f-b17d-6fb4bc4d794e",
+    "ids:proxyAuthentication" : {
+      "@type" : "ids:BasicAuthentication",
+      "@id" : "https://w3id.org/idsa/autogen/basicAuthentication/abad7f6a-7658-431f-a9d8-be92a1f20a4a"
+    },
+    "ids:proxyURI" : {
+      "@id" : "proxy.dortmund.isst.fraunhofer.de:3128"
+    },
+    "ids:noProxy" : [ {
+      "@id" : "https://localhost:8080/"
+    }, {
+      "@id" : "http://localhost:8080/"
+    } ]
+  } ],
+  "ids:connectorDescription" : {...},
+  "ids:configurationModelLogLevel" : {
+    "@id" : "idsc:NO_LOGGING"
+  },
+  "ids:connectorDeployMode" : {
+    "@id" : "idsc:TEST_DEPLOYMENT"
+  }
 }
 ```
 
+### Self-description
+
+```
+{
+    "@type" : "ids:BaseConnector",
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/d7468684-1283-40e5-9242-025fbdd4c78b",
+    "ids:publicKey" : {
+      "@type" : "ids:PublicKey",
+      "@id" : "https://w3id.org/idsa/autogen/publicKey/3d0733f4-a8b9-4ae3-a109-7bb0ffa777f1",
+      "ids:keyType" : {
+        "@id" : "idsc:RSA"
+      },
+      "ids:keyValue" : "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuw6mFrdflXZTJgFOA5smDXC09SmpJWoGpyERZNEy31pKdsRGhTipR27j9irmmqihv7gIgzCnx6kIRNGI2u0oFQ5FgvO1xxgzcihdpF0CheOf9INgisPkq5hj8Ae/DYXkvjhQ6c6ak/ZYfj0NpqyEPcJ5MLRmYGexMaMZmTbqDJvJl5JG3+bE3Ya21hTZYOxiSicpfFgJ30kn5aUIAtd05IZy7z1sDiVLtTXlLfe/ZQC4pnjFts+tc12sX9ihImnCkd0Wvz3CTZoyBSsc1TdBkb9m0C5tvg0fQP4QgF/zH2QoZnnrI52uAZ8MomWtY2lt3D0kkpR69pfVDJ7y3vN/ewIDAQAB"
+    },
+    "ids:version" : "v3.0.0",
+    "ids:description" : [ {
+      "@value" : "IDS Connector with static example resources hosted by the Fraunhofer ISST",
+      "@type" : "http://www.w3.org/2001/XMLSchema#string"
+    } ],
+    "ids:securityProfile" : {
+      "@id" : "idsc:BASE_SECURITY_PROFILE"
+    },
+    "ids:maintainer" : {
+      "@id" : "https://example.com"
+    },
+    "ids:curator" : {
+      "@id" : "https://example.com"
+    },
+    "ids:title" : [ {
+      "@value" : "Dataspace Connector",
+      "@type" : "http://www.w3.org/2001/XMLSchema#string"
+    } ],
+    "ids:hasDefaultEndpoint" : {
+      "@type" : "ids:ConnectorEndpoint",
+      "@id" : "https://w3id.org/idsa/autogen/connectorEndpoint/455a1352-e053-4400-ab5b-b99488ff9d01",
+      "ids:accessURL" : {
+        "@id" : "/api/ids/data"
+      }
+    },
+    "ids:inboundModelVersion" : [ "4.0.0" ],
+    "ids:outboundModelVersion" : "4.0.0"
+}
+```
+
+### Resource
+
+#### DSC Model
+
+```
+{
+  "title": "ExampleResource",
+  "description": "ExampleResourceDescription",
+  "policy": "...", 
+  "representations": [
+    {
+      "uuid": "8e3a5056-1e46-42e1-a1c3-37aa08b2aedd",
+      "type": "XML",
+      "byteSize": 101,
+      "name": "Example Representation",
+      "source": {
+        "type": "local"
+      }
+    }
+  ]
+}
+```
+
+#### IDS
+
+```
+{
+  "@type" : "ids:Resource",
+  "@id" : "https://w3id.org/idsa/autogen/resource/0573bfc3-4627-4c73-a0db-54745e120485",
+  "ids:language" : [ {
+    "@id" : "idsc:EN"
+  } ],
+  "ids:title" : [ {
+    "@value" : "ExampleResource",
+    "@language" : "en"
+  } ],
+  "ids:description" : [ {
+    "@value" : "ExampleResourceDescription",
+    "@language" : "en"
+  } ],
+  "ids:representation" : [ {
+    "@type" : "ids:Representation",
+    "@id" : "https://w3id.org/idsa/autogen/representation/8e3a5056-1e46-42e1-a1c3-37aa08b2aedd",
+    "ids:instance" : [ {
+      "@type" : "ids:Artifact",
+      "@id" : "https://w3id.org/idsa/autogen/artifact/8e3a5056-1e46-42e1-a1c3-37aa08b2aedd",
+      "ids:fileName" : "Example Representation",
+      "ids:byteSize" : 101
+    } ],
+    "ids:language" : {
+      "@id" : "idsc:EN"
+    },
+    "ids:mediaType" : {
+      "@type" : "ids:IANAMediaType",
+      "@id" : "https://w3id.org/idsa/autogen/iANAMediaType/0b2389b5-43df-4104-9c4c-9ae774f1cbb6",
+      "ids:filenameExtension" : "XML"
+    }
+  } ],
+  "ids:contractOffer" : [ {
+    "@type" : "ids:ContractOffer",
+    "@id" : "https://w3id.org/idsa/autogen/contractOffer/6ca796f6-a153-4080-9ab2-cd9260cfbfea",
+    "ids:permission" : [ {
+      "@type" : "ids:Permission",
+      "@id" : "https://w3id.org/idsa/autogen/permission/1c8e936f-226a-4642-ab79-5e9e4d66c473",
+      "ids:title" : [ {
+        "@value" : "Example Usage Policy",
+        "@type" : "http://www.w3.org/2001/XMLSchema#string"
+      } ],
+      "ids:description" : [ {
+        "@value" : "provide-access",
+        "@type" : "http://www.w3.org/2001/XMLSchema#string"
+      } ],
+      "ids:action" : [ {
+        "@id" : "idsc:USE"
+      } ]
+    } ],
+    "ids:provider" : {
+      "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+    }
+  } ],
+  "ids:keyword" : [ ],
+  "ids:created" : {
+    "@value" : "2021-01-24T17:43:50.930+01:00",
+    "@type" : "http://www.w3.org/2001/XMLSchema#dateTimeStamp"
+  },
+  "ids:modified" : {
+    "@value" : "2021-01-24T17:43:50.930+01:00",
+    "@type" : "http://www.w3.org/2001/XMLSchema#dateTimeStamp"
+  },
+  "ids:resourceEndpoint" : [ {
+    "@type" : "ids:ConnectorEndpoint",
+    "@id" : "https://w3id.org/idsa/autogen/connectorEndpoint/e5e2ab04-633a-44b9-87d9-a097ae6da3cf",
+    "ids:accessURL" : {
+      "@id" : "/api/ids/data"
+    }
+  } ]
+}
+```
 
 ## Policy Patterns
 
@@ -57,28 +214,28 @@
 
 ### Prohibit Access
 ```
-{
-  "@context" : {
-    "ids" : "https://w3id.org/idsa/core/"
-  },
-  "@type" : "ids:ContractOffer",
-  "@id" : "https://w3id.org/idsa/autogen/contractOffer/6dc1ca18-1a6b-4cf0-a84a-f374d50fe82d",
-  "ids:prohibition" : [ {
-    "@type" : "ids:Prohibition",
-    "@id" : "https://w3id.org/idsa/autogen/prohibition/ff1b43b9-f3b1-44b1-a826-2efccc199a76",
-    "ids:description" : [ {
-      "@value" : "prohibit-access",
-      "@type" : "http://www.w3.org/2001/XMLSchema#string"
-    } ],
-    "ids:action" : [ {
-      "@id" : "idsc:USE"
-    } ],
-    "ids:title" : [ {
-      "@value" : "Example Usage Policy",
-      "@type" : "http://www.w3.org/2001/XMLSchema#string"
-    } ]
-  } ]
-}
+    {
+      "@context" : {
+        "ids" : "https://w3id.org/idsa/core/"
+      },
+      "@type" : "ids:ContractOffer",
+      "@id" : "https://w3id.org/idsa/autogen/contractOffer/6dc1ca18-1a6b-4cf0-a84a-f374d50fe82d",
+      "ids:prohibition" : [ {
+        "@type" : "ids:Prohibition",
+        "@id" : "https://w3id.org/idsa/autogen/prohibition/ff1b43b9-f3b1-44b1-a826-2efccc199a76",
+        "ids:description" : [ {
+          "@value" : "prohibit-access",
+          "@type" : "http://www.w3.org/2001/XMLSchema#string"
+        } ],
+        "ids:action" : [ {
+          "@id" : "idsc:USE"
+        } ],
+        "ids:title" : [ {
+          "@value" : "Example Usage Policy",
+          "@type" : "http://www.w3.org/2001/XMLSchema#string"
+        } ]
+      } ]
+    }
 ```
 
 ### N Times Usage
@@ -371,86 +528,12 @@
 }
 ```
 
-## Configurations
-
-```
-{
-  "@context" : {
-    "ids" : "https://w3id.org/idsa/core/",
-    "idsc" : "https://w3id.org/idsa/code/"
-  },
-  "@type" : "ids:ConfigurationModel",
-  "@id" : "https://w3id.org/idsa/autogen/configurationModel/2ead2f4c-7569-462b-8db9-ea7bef7ed152",
-  "ids:connectorStatus" : {
-    "@id" : "idsc:CONNECTOR_ONLINE"
-  },
-  "ids:connectorProxy" : [ {
-    "@type" : "ids:Proxy",
-    "@id" : "https://w3id.org/idsa/autogen/proxy/8787228d-38ad-437f-b17d-6fb4bc4d794e",
-    "ids:proxyAuthentication" : {
-      "@type" : "ids:BasicAuthentication",
-      "@id" : "https://w3id.org/idsa/autogen/basicAuthentication/abad7f6a-7658-431f-a9d8-be92a1f20a4a"
-    },
-    "ids:proxyURI" : {
-      "@id" : "proxy.dortmund.isst.fraunhofer.de:3128"
-    },
-    "ids:noProxy" : [ {
-      "@id" : "https://localhost:8080/"
-    }, {
-      "@id" : "http://localhost:8080/"
-    } ]
-  } ],
-  "ids:connectorDescription" : {
-    "@type" : "ids:BaseConnector",
-    "@id" : "https://w3id.org/idsa/autogen/baseConnector/d7468684-1283-40e5-9242-025fbdd4c78b",
-    "ids:publicKey" : {
-      "@type" : "ids:PublicKey",
-      "@id" : "https://w3id.org/idsa/autogen/publicKey/3d0733f4-a8b9-4ae3-a109-7bb0ffa777f1",
-      "ids:keyType" : {
-        "@id" : "idsc:RSA"
-      },
-      "ids:keyValue" : "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuw6mFrdflXZTJgFOA5smDXC09SmpJWoGpyERZNEy31pKdsRGhTipR27j9irmmqihv7gIgzCnx6kIRNGI2u0oFQ5FgvO1xxgzcihdpF0CheOf9INgisPkq5hj8Ae/DYXkvjhQ6c6ak/ZYfj0NpqyEPcJ5MLRmYGexMaMZmTbqDJvJl5JG3+bE3Ya21hTZYOxiSicpfFgJ30kn5aUIAtd05IZy7z1sDiVLtTXlLfe/ZQC4pnjFts+tc12sX9ihImnCkd0Wvz3CTZoyBSsc1TdBkb9m0C5tvg0fQP4QgF/zH2QoZnnrI52uAZ8MomWtY2lt3D0kkpR69pfVDJ7y3vN/ewIDAQAB"
-    },
-    "ids:version" : "v3.0.0",
-    "ids:description" : [ {
-      "@value" : "IDS Connector with static example resources hosted by the Fraunhofer ISST",
-      "@type" : "http://www.w3.org/2001/XMLSchema#string"
-    } ],
-    "ids:securityProfile" : {
-      "@id" : "idsc:BASE_SECURITY_PROFILE"
-    },
-    "ids:maintainer" : {
-      "@id" : "https://example.com"
-    },
-    "ids:curator" : {
-      "@id" : "https://example.com"
-    },
-    "ids:title" : [ {
-      "@value" : "Dataspace Connector",
-      "@type" : "http://www.w3.org/2001/XMLSchema#string"
-    } ],
-    "ids:hasDefaultEndpoint" : {
-      "@type" : "ids:ConnectorEndpoint",
-      "@id" : "https://w3id.org/idsa/autogen/connectorEndpoint/455a1352-e053-4400-ab5b-b99488ff9d01",
-      "ids:accessURL" : {
-        "@id" : "/api/ids/data"
-      }
-    },
-    "ids:inboundModelVersion" : [ "4.0.0" ],
-    "ids:outboundModelVersion" : "4.0.0"
-  },
-  "ids:configurationModelLogLevel" : {
-    "@id" : "idsc:NO_LOGGING"
-  },
-  "ids:connectorDeployMode" : {
-    "@id" : "idsc:TEST_DEPLOYMENT"
-  }
-}
-```
 
 ## IDS Messages
 
-### Description Request Message: Request Self-description
+### Description Request: Self-description
+
+Request Message: 
 ```
 {
   "@context" : {
@@ -484,7 +567,65 @@
 }
 ```
 
-### Description Request Message: Request Metadata 
+Response Message: 
+```
+--
+Content-Disposition: form-data; name="header"
+Content-Type: text/plain;charset=UTF-8
+Content-Length: 1267
+
+{
+  "@context" : {
+    "ids" : "https://w3id.org/idsa/core/",
+    "idsc" : "https://w3id.org/idsa/code/"
+  },
+  "@type" : "ids:DescriptionResponseMessage",
+  "@id" : "https://w3id.org/idsa/autogen/descriptionResponseMessage/d4d67aaa-5e3f-479c-a144-6ada7ced91ad",
+  "ids:modelVersion" : "4.0.0",
+  "ids:issued" : {
+    "@value" : "2021-01-24T17:47:55.143+01:00",
+    "@type" : "http://www.w3.org/2001/XMLSchema#dateTimeStamp"
+  },
+  "ids:issuerConnector" : {
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+  },
+  "ids:senderAgent" : {
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+  },
+  "ids:securityToken" : {
+    "@type" : "ids:DynamicAttributeToken",
+    "@id" : "https://w3id.org/idsa/autogen/dynamicAttributeToken/3fa5130c-6983-4f88-b496-c54f686764c1",
+    "ids:tokenValue" : "...",
+    "ids:tokenFormat" : {
+      "@id" : "idsc:JWT"
+    }
+  },
+  "ids:recipientConnector" : [ {
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+  } ],
+  "ids:correlationMessage" : {
+    "@id" : "https://w3id.org/idsa/autogen/descriptionRequestMessage/d5f9dc10-94a3-4d92-a6ba-e4eea14fd463"
+  }
+}
+--
+Content-Disposition: form-data; name="payload"
+Content-Type: text/plain;charset=UTF-8
+Content-Length: 4051
+
+{
+  "@context" : {
+    "ids" : "https://w3id.org/idsa/core/",
+    "idsc" : "https://w3id.org/idsa/code/"
+  },
+  "@type" : "ids:BaseConnector",
+  ...
+}
+--
+```
+
+### Description Request: Metadata 
+
+Request Message: 
 ```
 {
   "@context" : {
@@ -521,4 +662,59 @@
 }
 ```
 
-### Artifact Request Message: Request Data
+Response Message:
+
+```
+--
+Content-Disposition: form-data; name="header"
+Content-Type: text/plain;charset=UTF-8
+Content-Length: 1267
+
+{
+  "@context" : {
+    "ids" : "https://w3id.org/idsa/core/",
+    "idsc" : "https://w3id.org/idsa/code/"
+  },
+  "@type" : "ids:DescriptionResponseMessage",
+  "@id" : "https://w3id.org/idsa/autogen/descriptionResponseMessage/325d6118-b5aa-4364-a8c0-4b660715aeb9",
+  "ids:modelVersion" : "4.0.0",
+  "ids:issued" : {
+    "@value" : "2021-01-24T17:52:22.760+01:00",
+    "@type" : "http://www.w3.org/2001/XMLSchema#dateTimeStamp"
+  },
+  "ids:issuerConnector" : {
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+  },
+  "ids:senderAgent" : {
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+  },
+  "ids:securityToken" : {
+    "@type" : "ids:DynamicAttributeToken",
+    "@id" : "https://w3id.org/idsa/autogen/dynamicAttributeToken/8ff9b176-22fd-4fc3-a2ff-0d324bb6c515",
+    "ids:tokenValue" : "...",
+    "ids:tokenFormat" : {
+      "@id" : "idsc:JWT"
+    }
+  },
+  "ids:recipientConnector" : [ {
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ea"
+  } ],
+  "ids:correlationMessage" : {
+    "@id" : "https://w3id.org/idsa/autogen/descriptionRequestMessage/0c57495a-c31a-461c-a372-6f5d1412f0bd"
+  }
+}
+--
+Content-Disposition: form-data; name="payload"
+Content-Type: text/plain;charset=UTF-8
+Content-Length: 2527
+
+{
+  "@context" : {
+    "ids" : "https://w3id.org/idsa/core/",
+    "idsc" : "https://w3id.org/idsa/code/"
+  },
+  "@type" : "ids:Resource",
+  ...
+}
+--
+```
