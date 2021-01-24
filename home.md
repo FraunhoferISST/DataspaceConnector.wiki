@@ -15,6 +15,21 @@
 
 ## IDS-ready
 
+<img width="240" height="271" align="right" src="https://www.isst.fraunhofer.de/de/news/pressemitteilungen/2020/Dataspace-Connector/jcr:content/contentPar/pressarticle/pressArticleParsys/textwithasset/imageComponent/image.img.4col.png/1608540266652/ids-ready.png">
+
+"The aim of the Dataspace Connector is to provide companies with an easy and trustworthy entry into 
+the International Data Spaces. There are three levels of certification for the International Data 
+Spaces, an initiative for cross-industry data exchange with over 100 European companies: Base, 
+Trusted and Trusted+. The DSC was deliberately tested for the Base certification level, as this does 
+not require specific hardware such as Trusted Platform Module chips in order to use the connector. 
+This makes it easier to use the DSC on different hardware and in cloud environments with a reasonable 
+sacrifice of hardware security features. 
+
+In addition, the Dataspace Connector is the only IDS connector that already supports the enforcement 
+of eight usage condition classes of the International Data Spaces Association and thus exceeds the 
+Base certification level."
+
+-- [News Release](https://www.isst.fraunhofer.de/de/news/pressemitteilungen/2020/Dataspace-Connector.html)
 
 
 ## Supported Features
