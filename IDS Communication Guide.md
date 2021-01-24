@@ -1,6 +1,4 @@
-# Hands-on IDS Communication
-
-To interact with the running application, the provided [endpoints](development.md#backend-api) can 
+To interact with the running application, the provided [endpoints](https://github.com/FraunhoferISST/DataspaceConnector/wiki/development#backend-api) can 
 be used - either automated by an application or manually by interacting with the Swagger UI. In the 
 following, it is explained how to provide data with a connector (from internal and external database) 
 and how to consume this from another one.

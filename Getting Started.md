@@ -1,8 +1,6 @@
-# Getting started
-
 At first, clone the repository: `git clone https://github.com/FraunhoferISST/DataspaceConnector.git`.
 
-If you want to deploy the connector yourself, follow the instructions of the [Development](development.md) 
+If you want to deploy the connector yourself, follow the instructions of the [Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/development) 
 section. If you do not want to build the connector yourself and just want to see how two connectors 
 communicate, take a look at the **two test setups placed at the corresponding 
 [release](https://github.com/FraunhoferISST/DataspaceConnector/releases)**. 
@@ -18,7 +16,7 @@ For requesting data from the provider, open the Swagger UI of the consumer
 (http://localhost:8081/admin/api with `admin` + `password`) and send a request as shown below. 
 Due to the missing requested resource, the self-description of the provider is returned in response. 
 To request a specific resource, it has to be created in the provider first.
-A more detailed explanation can be found [here](guide.md).
+A more detailed explanation can be found [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/ids-communication-guide).
 
 ![Data Request from Consumer to Provider](images/api-v1/example.png)
 

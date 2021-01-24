@@ -1,5 +1,3 @@
-# IDS Connector Architecture
-
 from [IDS Reference Architecture Model 3.0](https://www.internationaldataspaces.org/wp-content/uploads/2019/03/IDS-Reference-Architecture-Model-3.0.pdf)
 
 **The current Dataspace Connector implementation is the execution core container.**

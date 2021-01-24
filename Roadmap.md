@@ -1,5 +1,3 @@
-# Roadmap
-
 Some requirements are derived from the Dataspace Connector's [IDS-ready implementation concept](files/DSC_implementation_concept_ids_ready_v4.pdf "IDS-ready implementation concept").
 
 ## Core-Functionality
@@ -8,13 +6,13 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 
 | Priority | Task                                  | Responsible | Status      | Description                                              | Note        |
 |----------|:--------------------------------------|:------------|:------------|:---------------------------------------------------------|:------------|
-| 2        | Connector Orchestration in Kubernetes | ISST        | in progress | [here](roadmap.md#connector-orchestration-in-kubernetes) | modifications have been made |
-| 3        | Network Support                       |             |             | [here](roadmap.md#network-support)                       |  |
+| 2        | Connector Orchestration in Kubernetes | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#connector-orchestration-in-kubernetes) | modifications have been made |
+| 3        | Network Support                       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#network-support)                       |  |
 | 2        | Configurable Configuration            | IOSB-AST    | in progress |                                                          |  |
-| 2        | User Management                       |             |             | [here](roadmap.md#user-management)                       |  |
-| 3        | Update Support                        |             |             | [here](roadmap.md#update-support)                        |  |
-| 2        | Software Tests                        |             | ongoing     | [here](roadmap.md#software-tests)                        |  |
-| 1        | Software Documentation                |             | ongoing     | [here](roadmap.md#software-documentation)                |  |
+| 2        | User Management                       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#user-management)                       |  |
+| 3        | Update Support                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#update-support)                        |  |
+| 2        | Software Tests                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-tests)                        |  |
+| 1        | Software Documentation                |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-documentation)                |  |
 | 3        | Amazon AWS                            |             |             |  |  |
 
 ## IDS-Functionality
@@ -24,23 +22,23 @@ Responsible for this are mainly [@juliapampus](https://github.com/juliapampus), 
 
 | Timeline | Task                                   | Responsible | Status      | Description                                    | Note        |
 |:---------|:---------------------------------------|:------------|:------------|:-----------------------------------------------|:------------|
-| Q1/21    | Routing (e.g. Apache Camel)            | ISST        |             | [here](roadmap.md#routing-eg-apache-camel)     |   |
-|          | App (Store) Integration                | ISST        |             | [here](roadmap.md#app-store-integration)       |   |
-|          | Query Broker                           | ISST        |             | [here](roadmap.md#query-broker)                |   |
-|          | Integration of IDSCP 2.0               | ISST        |             | [here](roadmap.md#integration-of-idscp-20)     |   |
-|          | IDS-LDP Integration                    | ISST        |             | [here](roadmap.md#ids-ldp-integration)         |   |
+| Q1/21    | Routing (e.g. Apache Camel)            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#routing-eg-apache-camel)     |   |
+|          | App (Store) Integration                | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#app-store-integration)       |   |
+|          | Query Broker                           | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#query-broker)                |   |
+|          | Integration of IDSCP 2.0               | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#integration-of-idscp-20)     |   |
+|          | IDS-LDP Integration                    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#ids-ldp-integration)         |   |
 |          | Support Query Parameters               | ISST        | in progress |                                                |   |
-|          | Basic Clearing House Integration       | ISST        | in progress | [here](roadmap.md#clearing-house-integration)  | postponed to Q1/21, waiting for IMv4 integration in CH |
-| Q2/21    | Usage Control Extension                | ISST        |             | [here](roadmap.md#usage-control-extension)     |   |
-|          | Support ParIS                          | ISST        |             | [here](roadmap.md#support-paris)               |   |
-|          | Support Vocabulary Provider            | ISST        |             | [here](roadmap.md#support-vocabulary-provider) |   |
-|          | Extended Clearing House Integration    | ISST        |             | [here](roadmap.md#clearing-house-integration)  |   |
+|          | Basic Clearing House Integration       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#clearing-house-integration)  | postponed to Q1/21, waiting for IMv4 integration in CH |
+| Q2/21    | Usage Control Extension                | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#usage-control-extension)     |   |
+|          | Support ParIS                          | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-paris)               |   |
+|          | Support Vocabulary Provider            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-vocabulary-provider) |   |
+|          | Extended Clearing House Integration    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#clearing-house-integration)  |   |
 
 ## Open Topics
 
 Here, we will collect terms and topics whose implementation and integration can be discussed if required.
 
-* [GUI Development](roadmap.md#gui-development)
+* [GUI Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#gui-development)
 * Integration of hyperscalers
 * Query Languages: https://partiql.org/
 
@@ -97,7 +95,7 @@ We are open for any developments regarding a separate GUI for the Dataspace Conn
 
 ### Routing (e.g. Apache Camel)
 
-❌ As described [here](architecture.md), the integration of a routing framework as e.g. Apache Camel will improve and extend the data flow an its interception.
+❌ As described [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/ids-connector-architecture), the integration of a routing framework as e.g. Apache Camel will improve and extend the data flow an its interception.
 
 ### App (Store) Integration
 

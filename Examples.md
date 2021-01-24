@@ -1,5 +1,3 @@
-# Example JSON Strings
-
 ## Connector
 
 ### Configuration

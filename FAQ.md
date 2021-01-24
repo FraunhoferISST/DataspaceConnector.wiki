@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 Please take a look at the [issues](https://github.com/FraunhoferISST/DataspaceConnector/issues) and 
 [discussions](https://github.com/FraunhoferISST/DataspaceConnector/discussions) as well.
 
@@ -52,13 +50,13 @@ truststore placed at `resources/conf` by the IDS Framework. To avoid problems wi
 running instance of the Dataspace Connector, the SSL settings of the external application should 
 either be disabled in the `application.properties`, or its keystore should be replaced by the IDS 
 keystore with the IDS Connector certificate. For any other URL, you need to extend your truststore. 
-Have a look at [configuration settings](development.md#configurations) for more details.
+Have a look at [configuration settings](https://github.com/FraunhoferISST/DataspaceConnector/wiki/development#configurations) for more details.
 
 **Why do I get a Rejection Message `Rejection Message: Token could not be parsed!`?**
 
 The Dataspace Connector returns this error when the `ids:connectorDeployMode` was set to 
 `idsc:PRODUCTIVE_DEPLOYMENT` without using a valid IDS keystore. Have a look at 
-[configuration settings](development.md#configurations) for more details.
+[configuration settings](https://github.com/FraunhoferISST/DataspaceConnector/wiki/development#configurations) for more details.
 
 **There is a error (`ERROR TokenManagerService:166 - Something else went wrong:`) thrown in my log 
 every time I am sending an IDS message, although I am getting correct response messages.**

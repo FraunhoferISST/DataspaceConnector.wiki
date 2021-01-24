@@ -1,10 +1,8 @@
-# Development
-
 At first, clone the repository: `git clone https://github.com/FraunhoferISST/DataspaceConnector.git`.
 
 
 If you want to setup the connector application yourself, follow the instructions below. If you 
-encounter any problems, please have a look at the [FAQ](faq.md). 
+encounter any problems, please have a look at the [FAQ](https://github.com/FraunhoferISST/DataspaceConnector/wiki/faq). 
 
 ## Configurations
 
@@ -107,12 +105,12 @@ The Dataspace Connector uses Spring Data JPA to set up the database and manage i
 Spring Data JPA supports many well-known relational databases out of the box. Thus, the internal H2 
 can be replaced by e.g. MySQL, PostgreSQL, or Oracle databases with minimal effort.
 
-To use another database for the Dataspace Connector, follow [these](database.md) steps.
+To use another database for the Dataspace Connector, follow [these](https://github.com/FraunhoferISST/DataspaceConnector/wiki/database-configuration) steps.
 
 ### Logging
 
 The Dataspace Connector provides multiple ways for logging and accessing information. Please find a
-detailed description on how to set up static and runtime configurations [here](logging.md).
+detailed description on how to set up static and runtime configurations [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/logging).
 
 ## Deployment
 
@@ -150,7 +148,7 @@ instructions: `docker run --publish 8080:8080 --detach --name bb <IMAGE_NAME:TAG
 **Option 2: Using Docker Compose**
 1. The `docker-compose.yml` sets up the connector application and a PostgreSQL database. If 
 necessary, make your changes in the `connector.env` and `postgres.env`. Please find more details 
-about setting up different databases [here](database.md).
+about setting up different databases [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/database-configuration).
 2. If you are starting the application for the very first time, change `spring.jpa.hibernate.ddl-auto=update` 
 in the `application.properties` to `spring.jpa.hibernate.ddl-auto=create`. 
 3. For starting the application, run `docker-compose up`. Have a look at the `docker-compose.yaml` 
@@ -165,7 +163,7 @@ at the `Dockerfile` inside the [`docker-setup.zip`](https://github.com/Fraunhofe
 ### Run Tests
 
 Tests will be executed automatically when running Maven commands `package`, `verify`, `install`, 
-`site`, or `deploy`. An overview of the implemented test classes is placed [here](tests.md).
+`site`, or `deploy`. An overview of the implemented test classes is placed [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/software-tests).
 To run tests manually, execute the following commands in the root directory of the project:
 
 Run all tests
@@ -191,7 +189,7 @@ The .yaml file can be downloaded at https://localhost:8080/v3/api-docs.yaml.
 #### OpenApi
 
 The connector provides several endpoints for resource database handling and IDS messaging. Details 
-on how to interact with them can be found [here](guide.md).
+on how to interact with them can be found [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/ids-communication-guide).
 
 *  `Connector: Selfservice` provides information about the running connector and settings for contract 
 negotiation and policy enforcement behaviour.
