@@ -15,6 +15,8 @@
 
 ## IDS-ready
 
+Find the implementation concept [here](files/DSC_implementation_concept_ids_ready_v4.pdf).
+
 <img width="240" height="271" align="right" src="https://www.isst.fraunhofer.de/de/news/pressemitteilungen/2020/Dataspace-Connector/jcr:content/contentPar/pressarticle/pressArticleParsys/textwithasset/imageComponent/image.img.4col.png/1608540266652/ids-ready.png">
 
 "The aim of the Dataspace Connector is to provide companies with an easy and trustworthy entry into 
@@ -29,8 +31,7 @@ In addition, the Dataspace Connector is the only IDS connector that already supp
 of eight usage condition classes of the International Data Spaces Association and thus exceeds the 
 Base certification level."
 
--- [News Release](https://www.isst.fraunhofer.de/de/news/pressemitteilungen/2020/Dataspace-Connector.html)
-
+— [News Release](https://www.isst.fraunhofer.de/de/news/pressemitteilungen/2020/Dataspace-Connector.html)
 
 ## Supported Features
 
