@@ -44,7 +44,14 @@ and for received messages, the sent DAT will not be checked.
 To turn on the DAT checking, you need to set the `ids:connectorDeployMode` to `idsc:PRODUCTIVE_DEPLOYMENT`. 
 For getting a trusted certificate, contact [Gerd Brost](mailto:gerd.brost@aisec.fraunhofer.de). 
 Add the keystore with the IDS certificate inside to the `resources/conf` and change the filename at 
-`ids:keyStore` accordingly. 
+`ids:keyStore` accordingly. In addition, set your connector id to the IDS certificate's name (UUID) to 
+uniquely identify your connector towards e.g. the IDS metadata broker:
+
+```
+"ids:connectorDescription" : {
+    "@type" : "ids:BaseConnector",
+    "@id" : "https://w3id.org/idsa/autogen/baseConnector/xxx",
+```
 
 > **Important**: The `test deployment` and accepting a demo cert is for testing purposes only! This 
 > mode is a security risk and cannot ensure that the connector is talking to a verified IDS 
