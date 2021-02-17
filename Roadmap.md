@@ -41,6 +41,7 @@ Here, we will collect terms and topics whose implementation and integration can 
 * [GUI Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#gui-development)
 * Integration of hyperscalers
 * Query Languages: https://partiql.org/
+* Support streaming data
 
 
 ## Details
