@@ -7,6 +7,7 @@
 * [Getting Started](https://github.com/FraunhoferISST/DataspaceConnector/wiki/getting-started): Get an example setup running without diving into the code. 
 * [Hands on IDS Communication](https://github.com/FraunhoferISST/DataspaceConnector/wiki/ids-communication-guide): This page explains how to use the API of the connector.
 * [IDS Connector Architecture](https://github.com/FraunhoferISST/DataspaceConnector/wiki/ids-connector-architecture): Connector information from the reference architecture model at a glance.
+* [Kubernetes](https://github.com/International-Data-Spaces-Association/DataspaceConnector/wiki/Kubernetes): Example and description for deploying the Dataspace Connector in Kubernetes
 * [Logging](https://github.com/FraunhoferISST/DataspaceConnector/wiki/logging): Here, you can find a detailed description on how to use built-in logging functionality.
 * [Roadmap](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap): Ensuring developments following the same goal, the project's roadmap and each aspect are described in detail.
 * [Software Documentation](https://github.com/FraunhoferISST/DataspaceConnector/wiki/software-documentation): For the developers, some software documentation is provided.
