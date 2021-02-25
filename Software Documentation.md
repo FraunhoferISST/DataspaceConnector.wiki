@@ -48,7 +48,11 @@ reached from an external network.
 
 ### Metadata & Data Exchange
 
+![Message Sequence Overview](images/sequence-messages.png)
+
 ### Policy Negotiation
+
+![Policy Negotiation Overview](images/sequence-negotiation.png)
 
 ## Supported IDS Messages
 
