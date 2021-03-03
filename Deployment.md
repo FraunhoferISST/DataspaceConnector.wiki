@@ -156,13 +156,8 @@ instructions: `docker run --publish 8080:8080 --detach --name bb <IMAGE_NAME:TAG
 1. The `docker-compose.yml` sets up the connector application and a PostgreSQL database. If 
 necessary, make your changes in the `connector.env` and `postgres.env`. Please find more details 
 about setting up different databases [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/database-configuration).
-2. If you are starting the application for the very first time, change `spring.jpa.hibernate.ddl-auto=update` 
-in the `application.properties` to `spring.jpa.hibernate.ddl-auto=create`. 
-3. For starting the application, run `docker-compose up`. Have a look at the `docker-compose.yaml` 
+2. For starting the application, run `docker-compose up`. Have a look at the `docker-compose.yaml` 
 and make your own configurations if necessary.
-4. For any further container starts, reset the setting of Step 2 to `update`. **Otherwise, changes 
-in the database will be lost and overwritten.** Rebuild the image by running `docker-compose build --no-cache` 
-and then follow Step 3.
 
 If you just want to run a built jar file (with an H2 database) inside a docker image, have a look 
 at the `Dockerfile` inside the [`docker-setup.zip`](https://github.com/FraunhoferISST/DataspaceConnector/releases).
