@@ -1,5 +1,6 @@
 **Welcome to the Dataspace Connector Wiki!** 
 
+* [Camel](https://github.com/International-Data-Spaces-Association/DataspaceConnector/wiki/Using-Camel): Here, you can find instructions for using Camel with the Dataspace Connector
 * [Database Configuration](https://github.com/FraunhoferISST/DataspaceConnector/wiki/database-configuration): On this page, you can find some more details on how to replace the built-in database.
 * [Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/development): Here, you can find a detailed guide for developing and deploying the software.
 * [Example JSON Strings](https://github.com/FraunhoferISST/DataspaceConnector/wiki/examples): Whether policies or IDS messages, this page shows examples of IDS metadata. 
