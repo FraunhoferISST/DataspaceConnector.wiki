@@ -9,7 +9,7 @@
 * [IDS Connector Architecture](https://github.com/FraunhoferISST/DataspaceConnector/wiki/ids-connector-architecture): Connector information from the reference architecture model at a glance.
 * [Kubernetes](https://github.com/International-Data-Spaces-Association/DataspaceConnector/wiki/Kubernetes): Example and description for deploying the Dataspace Connector in Kubernetes
 * [Logging](https://github.com/FraunhoferISST/DataspaceConnector/wiki/logging): Here, you can find a detailed description on how to use built-in logging functionality.
-* [Parametrized Backend Calls](https://github.com/International-Data-Spaces-Association/DataspaceConnector/wiki/Parametrized-backend-calls): Here, you can find details on how to use dynamic URLs for backends
+* [Parametrized Backend Calls](https://github.com/International-Data-Spaces-Association/DataspaceConnector/wiki/Parametrized-backend-calls): Here, you can find details on how to use dynamic URLs for backends.
 * [Roadmap](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap): Ensuring developments following the same goal, the project's roadmap and each aspect are described in detail.
 * [Software Documentation](https://github.com/FraunhoferISST/DataspaceConnector/wiki/software-documentation): For the developers, some software documentation is provided.
 * [Software Tests](https://github.com/FraunhoferISST/DataspaceConnector/wiki/software-tests): Here, you can find more details about tests.
