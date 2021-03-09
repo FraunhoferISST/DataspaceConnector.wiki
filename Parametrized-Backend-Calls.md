@@ -54,3 +54,84 @@ variables should be supplied. It is also possible to partly omit the request bod
 	    "key": "value"
 	  }
 	}
+
+## Examples
+
+### Query parameters
+
+#### Scenario 
+
+A data provider wants to share data from a REST API that uses query parameters. They don't want to create an additional
+representation for each possible combination of query parameters, but instead offer the API's data using one single
+representation and letting the data consumer decide on the query parameters they want to use.
+
+#### Steps
+
+1. Provider defines the base URL of the REST API as the URL in the resource representation:
+    `http://example-backend.com` 
+2. Provider provides a link to the REST API documentation in the field *endpointDocumentation* of the resource's 
+metadata.
+    ```
+        Query parameters according to API documentation: 
+            required: name (any string)
+            optional: number (any positive integer)
+    ```
+3. Consumer follows the link to the REST API documentation after requesting the resource's metadata.
+4. Consumer specifies the query parameters in the request body when sending an artifact request. Here, all values have
+to be declared as strings, even if the query parameter is e.g. of type integer.
+    1) only the required parameter
+    ```
+        {
+          "params": {
+            "name": "John"
+          }
+        }
+    ```
+    2) the required and the optional parameter
+    ```
+        {
+          "params": {
+            "name": "John",
+            "number": "3"
+          }
+        }
+    ```
+5. After receiving the ArtifactRequestMessage, the provider connector fetches the data from the backend system after 
+appending the specified query parameters to the URL. 
+    1) `http://backend.com?name=John`
+    2) `http://backend.com?name=John&number=3`
+     	
+### Path variables	
+
+#### Scenario
+ 
+A data provider wants to share data from a REST API that uses path variables. They don't want to create an additional
+representation for each possible path variable value or each possible combination of values, but instead offer the 
+API's data using one single representation and letting the data consumer decide which path variable value(s) they want 
+use.
+
+#### Steps
+
+1. Provider defines the URL of the REST API as the URL in the resource representation, where the path variables
+are enclosed by curly brackets:
+    `http://backend.com/{name}/{number}` 
+2. Provider provides a link to the REST API documentation in the field *endpointDocumentation* of the resource's 
+metadata.  
+    ```
+       Path variables according to API documentation:
+            required: name (any string), number (any positive integer)
+    ```
+3. Consumer follows the link to the REST API documentation after requesting the resource's metadata.
+4. Consumer specifies the path variables in the request body when sending an artifact request. Here, all values have 
+to be declared as strings, even if the path variable is e.g. of type integer. 
+    ```
+        {
+          "pathVariables": {
+            "name": "John",
+            "number": "3"
+          }
+        }
+   ```
+5. After receiving the ArtifactRequestMessage, the provider connector fetches the data from the backend system after 
+replacing the path variables in the URL.
+    `http://backend.com/John/3`
