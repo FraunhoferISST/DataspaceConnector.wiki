@@ -1,7 +1,7 @@
 **Welcome to the Dataspace Connector Wiki!** 
 
 * [Database Configuration](https://github.com/FraunhoferISST/DataspaceConnector/wiki/database-configuration): On this page, you can find some more details on how to replace the built-in database.
-* [Development](https://github.com/FraunhoferISST/DataspaceConnector/wiki/development): Here, you can find a detailed guide for developing and deploying the software.
+* [Deployment](https://github.com/FraunhoferISST/DataspaceConnector/wiki/deployment): Here, you can find a detailed guide for developing and deploying the software.
 * [Example JSON Strings](https://github.com/FraunhoferISST/DataspaceConnector/wiki/examples): Whether policies or IDS messages, this page shows examples of IDS metadata. 
 * [FAQ](https://github.com/FraunhoferISST/DataspaceConnector/wiki/faq): You have encountered an apparently unsolvable problem? Maybe someone else has already found a solution.
 * [Getting Started](https://github.com/FraunhoferISST/DataspaceConnector/wiki/getting-started): Get an example setup running without diving into the code. 
