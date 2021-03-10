@@ -323,3 +323,9 @@ used (note that this requires a Dockerfile to be added to the Camel application 
 The *camel-context.xml* has to be mounted to the Camel application container under the same path specified in the Camel 
 application's main class (*@ImportResource("file:/some/path/camel-context.xml")*). In the *docker-compose.yaml* you can 
 also add all services required for the routes, like a database or an MQTT broker.
+
+## Using apps
+
+When using Camel, data apps can be integrated into the routes. There is currently an ongoing discussion on how to 
+use data apps in Camel routes and how to transfer usage control relevant information to these apps. An example route
+for app usage will be added here as soon as a consensus has been reached.
