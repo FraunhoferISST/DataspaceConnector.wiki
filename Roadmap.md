@@ -80,17 +80,17 @@ We are open for any developments regarding a separate GUI for the Dataspace Conn
 
 ### Logging
 
-✅ **AUD 01 Access control logging**: Connector logs each access control decision in the form of an integrity protected log entry in its domain.
+❌ **AUD 01 Access control logging**: Connector logs each access control decision in the form of an integrity protected log entry in its domain.
 
-✅ **AUD 02 Data access logging**: Connector logs every access to data in the form of an integrity protected entry in its domain.
+❌ **AUD 02 Data access logging**: Connector logs every access to data in the form of an integrity protected entry in its domain.
 
-✅ **AUD 03 Configuration changes logging**: Connector logs any changes made to its configuration in the form of integrity protected entries in its domain.
+❌ **AUD 03 Configuration changes logging**: Connector logs any changes made to its configuration in the form of integrity protected entries in its domain.
 
-✅ **CR 2.8 Auditable events**: The component shall provide the capability to generate audit records relevant to security for the following categories: a) access control; b) request errors; c) control system events; d) backup and restore event; e) configuration changes; and f) audit log events.  Individual audit records shall include:  g) timestamp; h) source (originating device, software process or human user account); i) category; j) type; k) event ID; and l) event result.
+❌ **CR 2.8 Auditable events**: The component shall provide the capability to generate audit records relevant to security for the following categories: a) access control; b) request errors; c) control system events; d) backup and restore event; e) configuration changes; and f) audit log events.  Individual audit records shall include:  g) timestamp; h) source (originating device, software process or human user account); i) category; j) type; k) event ID; and l) event result.
 
-✅ **CR 2.9 Audit storage capacity**: The component shall a) provide the capability to allocate audit record storage capacity according to commonly recognized recommendations for log management; and b) provide mechanisms to protect against a failure of the component when it reaches or exceeds the audit storage capacity.
+❌ **CR 2.9 Audit storage capacity**: The component shall a) provide the capability to allocate audit record storage capacity according to commonly recognized recommendations for log management; and b) provide mechanisms to protect against a failure of the component when it reaches or exceeds the audit storage capacity.
 
-✅ **CR 2.10 Response to audit processing failures**: The component shall a) provide the capability to protect against the loss of essential services and functions in the event of an audit processing failure; and b) provide the capability to support appropriate actions in response to an audit processing failure according to commonly accepted industry practices and recommendations.
+❌ **CR 2.10 Response to audit processing failures**: The component shall a) provide the capability to protect against the loss of essential services and functions in the event of an audit processing failure; and b) provide the capability to support appropriate actions in response to an audit processing failure according to commonly accepted industry practices and recommendations.
 
 ✅ **CR 2.11 Timestamps**: The component shall provide the capability to create timestamps (including date and time) for use in audit records.
 
