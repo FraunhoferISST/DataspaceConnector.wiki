@@ -12,6 +12,7 @@ Example policies for each of them can be found by using the endpoint `POST /admi
 to delete it at a specified time stamp (xsd:datetime)
 - **Usage Logging**: allows data usage if logged to the Clearing House
 - **Usage Notification**: allows data usage with notification message (notification endpoint URI)
+- **Connector Restricted Usage**: allows data usage for a specific connector (connector ID)
 
 The usage policy is added to the metadata of a resource. 
 The classes at `src/main/java/de/fraunhofer/isst/dataspaceconnector/services/usagecontrol` read, 
@@ -22,8 +23,8 @@ policies are checked. We distinguish between the provider side and the consumer 
 
 When the data provider receives an `ArtifactRequestMessage` from an external connector, the 
 `ArtifactMessageHandler` checks the pattern of the policy that was added to the requested resource. 
-If the pattern matches one of the following three, an appropriate policy check is performed: 
-`PROVIDE_ACCESS`, `PROHIBIT_ACCESS`, or `USAGE_DURING_INTERVAL`. 
+If the pattern matches one of the following five, an appropriate policy check is performed: 
+`PROVIDE_ACCESS`, `PROHIBIT_ACCESS`, `USAGE_DURING_INTERVAL`, `USAGE_UNTIL_DELETION` or `CONNECTOR_RESTRICTED_USAGE`. 
 
 Depending on the specified rules, the access permission will be set to true or false.
 If it is true, the data provider returns the data. If not, it will respond with a 
