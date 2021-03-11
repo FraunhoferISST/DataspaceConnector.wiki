@@ -526,6 +526,46 @@
 }
 ```
 
+### Connector Restricted Usage 
+```
+{
+  "@context" : {
+    "ids" : "https://w3id.org/idsa/core/"
+  },
+  "@type" : "ids:ContractOffer",
+  "@id" : "https://w3id.org/idsa/autogen/contractOffer/edb9ae16-a3f2-4d09-9f99-7f8408119162",
+  "ids:permission" : [ {
+    "@type" : "ids:Permission",
+    "@id" : "https://w3id.org/idsa/autogen/permission/478b29bd-e85e-4482-8816-0d507dc8683d",
+    "ids:description" : [ {
+      "@value" : "connector-restricted-usage",
+      "@type" : "http://www.w3.org/2001/XMLSchema#string"
+    } ],
+    "ids:title" : [ {
+      "@value" : "Example Usage Policy",
+      "@type" : "http://www.w3.org/2001/XMLSchema#string"
+    } ],
+    "ids:action" : [ {
+      "@id" : "idsc:USE"
+    } ],
+    "ids:constraint" : [ {
+      "@type" : "ids:Constraint",
+      "@id" : "https://w3id.org/idsa/autogen/constraint/fe8a40f9-38ad-4772-92c3-bb3eba2cba98",
+      "ids:leftOperand" : {
+        "@id" : "idsc:SYSTEM"
+      },
+      "ids:rightOperand" : {
+        "@value" : "https://w3id.org/idsa/autogen/baseConnector/7b934432-a85e-41c5-9f65-669219dde4ae",
+        "@type" : "xsd:anyURI"
+      },
+      "ids:operator" : {
+        "@id" : "idsc:SAME_AS"
+      }
+    } ]
+  } ]
+}
+```
+
 
 ## IDS Messages
 
