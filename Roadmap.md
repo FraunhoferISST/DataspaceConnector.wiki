@@ -44,7 +44,7 @@ Here, we will collect terms and topics whose implementation and integration can 
 * Support streaming data
 * Asynchronous message handling
 * Push data from provider to consumer
-* Additional encryption of transfered data
+* Additional encryption of transferred data
 
 
 ## Details
