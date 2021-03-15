@@ -52,10 +52,11 @@ This is a list of currently implemented features, which is continuously updated.
 *  Read IDS response messages: deserialize and save requested data & metadata in internal database
 *  IDS message handling with the IDS Broker (IDS Lab): `ConnectorUpdateMessage`, `ConnectorUnavailableMessage`, 
 `ResourceUpdateMessage`, `ResourceUnavailableMessage`, `QueryMessage`
-* Further supported message types: sending `NotificationMessage` and `LogMessage`, receiving `NotificationMessage`
-*  Usage control with 8 ODRL policy patterns following the IDS policy language specifications: 
+* Further supported message types: sending `NotificationMessage` and `LogMessage`, receiving `NotificationMessage` 
+* Receiving `ResourceUpdateMessage` and updating the data automatically.
+*  Usage control with 9 ODRL policy patterns following the IDS policy language specifications: 
 `provide access`, `prohibit access`, `usage during interval`, `n times usage`, `duration usage`, 
-`usage until deletion`, `usage logging`, `usage notification`
+`usage until deletion`, `usage logging`, `usage notification`, `connector-restricted usage`
 
 ### Core Functionality
 
