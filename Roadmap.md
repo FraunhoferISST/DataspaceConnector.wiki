@@ -26,7 +26,7 @@ Responsible for this are mainly [@juliapampus](https://github.com/juliapampus), 
 |          | Integration of IDSCP 2.0               | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#integration-of-idscp-20)     |   |
 |          | IDS-LDP Integration                    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#ids-ldp-integration)         |   |
 |          | Support Query Parameters               | ISST        | in progress |                                                |   |
-|          | Basic Clearing House Integration       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#clearing-house-integration)  | in review |
+|          | Basic Clearing House Integration       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#clearing-house-integration)  | in revision |
 | Q2/21    | Usage Control Extension                | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#usage-control-extension)     |   |
 |          | Support ParIS                          | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-paris)               |   |
 |          | Support Vocabulary Provider            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-vocabulary-provider) |   |
