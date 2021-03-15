@@ -68,6 +68,7 @@ For roadmap details, see [here](https://github.com/FraunhoferISST/DataspaceConne
 | Exception Handling         | ISST        | done    | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#exception-handling)        |      |
 | Logging                    | ISST        | done    | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#logging)                   |      |
 | Code Quality Improvements  | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#code-quality-improvements) |      |
+| Additional Configurations | ISST        | done    | |
 
 ### IDS Functionality
 
