@@ -150,6 +150,8 @@ We are open for any developments regarding a separate GUI for the Dataspace Conn
 
 ❌ Policy enforcement should be configurable. For this, the current access and usage control must be modular and interchangeable. As a possible alternative, MyData and a corresponding interceptor for the data flow will be integrated into the DSC.
 
+❌ Possibility to define policy patterns.
+
 ### Support ParIS
 
 ❌ In order to provide additional information about the IDS participants, the DSC needs the connection of the Participant Information Service (ParIS) provided by the Fraunhofer IAIS.
