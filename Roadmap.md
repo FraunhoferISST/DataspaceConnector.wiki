@@ -10,7 +10,6 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 | 3        | Network Support                       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#network-support)                       |  |
 | 2        | Configurable Configuration            | IOSB-AST    | in progress |                                                          |  |
 | 2        | User Management                       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#user-management)                       |  |
-| 3        | Update Support                        |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#update-support)                        |  |
 | 2        | Software Tests                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-tests)                        |  |
 | 1        | Software Documentation                |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-documentation)                |  |
 | 3        | Amazon AWS                            |             |             |  |  |
