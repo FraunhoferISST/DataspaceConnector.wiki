@@ -22,7 +22,7 @@ Responsible for this are mainly [@juliapampus](https://github.com/juliapampus), 
 
 | Timeline | Task                                   | Responsible | Status      | Description                                    | Note        |
 |:---------|:---------------------------------------|:------------|:------------|:-----------------------------------------------|:------------|
-| Q1/21    | Routing (e.g. Apache Camel)            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#routing-eg-apache-camel)     |   |
+| Q1/21    | Routing (e.g. Apache Camel)            | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#routing-eg-apache-camel)     |   |
 |          | App (Store) Integration                | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#app-store-integration)       |   |
 |          | Query Broker                           | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#query-broker)                |   |
 |          | Integration of IDSCP 2.0               | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#integration-of-idscp-20)     |   |
@@ -42,6 +42,8 @@ Here, we will collect terms and topics whose implementation and integration can 
 * Integration of hyperscalers
 * Query Languages: https://partiql.org/
 * Support streaming data
+* Asynchronous data exchange
+* Push data
 
 
 ## Details
