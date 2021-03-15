@@ -42,7 +42,7 @@ Here, we will collect terms and topics whose implementation and integration can 
 * Integration of hyperscalers
 * Query Languages: https://partiql.org/
 * Support streaming data
-* Asynchronous data exchange
+* Asynchronous message handling
 * Push data from provider to consumer
 * Additional encryption of transfered data
 
