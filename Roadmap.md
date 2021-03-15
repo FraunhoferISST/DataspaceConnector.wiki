@@ -43,7 +43,7 @@ Here, we will collect terms and topics whose implementation and integration can 
 * Query Languages: https://partiql.org/
 * Support streaming data
 * Asynchronous data exchange
-* Push data
+* Push data from provider to consumer
 
 
 ## Details
