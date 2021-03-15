@@ -48,8 +48,11 @@ The Camel Context is Camel's runtime system and is thus required for running any
 (under *src/main/resources*) to keep the Camel Context running for as long as the application is running. Otherwise, it 
 will shut down shortly after start-up.
 
-### 4. Define Camel Context
+### 4. Deploy routes
 
+#### Initial/static route deployment
+
+The easiest way to deploy routes is to statically define them in the Camel Context before the application starts.
 Spring will create a default Camel Context on application start. When using that context, all beans and routes you want 
 to use have to be declared separately/in different locations. By defining a Camel Context in an XML file 
 (e.g. *camel-context.xml*) and importing that into the Springboot application, the whole context including routes and 
@@ -70,7 +73,7 @@ The basic structure of the file looks like this:
 
 	</beans>
 
-#### Location of the Camel Context XML file:
+##### Location of the Camel Context XML file
 
 1. The XML file can be added directly to the Springboot classpath (in *src/main/resources*) and imported by adding 
 ```@ImportResource("classpath:camel-context.xml")``` to the application's main class. When using this approach, the 
@@ -80,7 +83,7 @@ application will have to be rebuilt every time changes to the Camel Context are 
 project just has to be restarted, not rebuilt, when changes to the Camel Context are made. When using this approach, 
 the file has to be made available for the application under the specified path, e.g. through a mount when using Docker. 
 
-#### Adding routes:
+##### Adding routes
 
 Inside the *camelContext* tag, any desired number of routes can be added by defining them inside *route* tags:
  
@@ -92,7 +95,7 @@ Inside the *camelContext* tag, any desired number of routes can be added by defi
 
 Find more detailed information on how to define routes in the chapter [Defining Camel routes](#defining-camel-routes).
 
-#### Adding beans:
+##### Adding beans
 
 While some routes can run without any additional configuration, others require the declaration of beans. For example, 
 a data source bean has to be defined when using a database in a route. All required beans can be defined in the 
@@ -108,6 +111,170 @@ a data source bean has to be defined when using a database in a route. All requi
 		</route>
 	</camelContext>
 
+#### Dynamic route deployment
+
+While the static deployment of routes is a simple and quick solution and will probably suffice for testing purposes, in
+most cases there will be a need to deploy and/or remove routes dynamically at runtime. A possible solution is to send 
+XML files containing routes and, if necessary, required beans to the Camel application via HTTP. In the 
+following, an example is given on how to define the endpoints required for this approach.
+
+In order to be able to define any HTTP endpoints in the application, add this dependency to the POM, if it isn't 
+already present:
+
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-web</artifactId>
+    </dependency>
+
+##### Endpoints for routes
+
+Create a Spring *RestController* class with a field of type ```org.apache.camel.impl.DefaultCamelContext```. An 
+```org.apache.camel.CamelContext``` instance can be obtained through autowiring and cast to a *DefaultCamelContext* 
+instance, which will be used to add and remove routes at runtime. Then add two methods to this class, one for adding
+routes read from an XML file and one for removing routes using their ID.
+    
+    import org.apache.camel.CamelContext;
+    import org.apache.camel.impl.DefaultCamelContext;
+    import org.apache.camel.model.Constants;
+    import org.apache.camel.model.RoutesDefinition;
+    import org.springframework.beans.factory.annotation.Autowired;
+    import org.springframework.http.HttpStatus;
+    import org.springframework.http.ResponseEntity;
+    import org.springframework.web.bind.annotation.DeleteMapping;
+    import org.springframework.web.bind.annotation.PathVariable;
+    import org.springframework.web.bind.annotation.PostMapping;
+    import org.springframework.web.bind.annotation.RequestMapping;
+    import org.springframework.web.bind.annotation.RequestParam;
+    import org.springframework.web.bind.annotation.RestController;
+    import org.springframework.web.multipart.MultipartFile;
+    
+    import javax.xml.bind.JAXBContext;
+    import javax.xml.bind.Unmarshaller;
+    import java.io.InputStream;
+    
+    @RestController
+    @RequestMapping("/routes")
+    public class RoutesController {
+    
+        private DefaultCamelContext camelContext;
+    
+        @Autowired
+        public RoutesController(CamelContext camelContext) {
+            this.camelContext = (DefaultCamelContext) camelContext;
+        }
+    
+        @PostMapping
+        public ResponseEntity<String> addRoute(@RequestParam("file") MultipartFile file) {
+            JAXBContext jaxb = JAXBContext.newInstance(Constants.JAXB_CONTEXT_PACKAGES);
+            Unmarshaller unmarshaller = jaxb.createUnmarshaller();
+
+            InputStream inputStream = file.getInputStream();
+            RoutesDefinition routes = (RoutesDefinition) unmarshaller.unmarshal(inputStream);
+            camelContext.addRouteDefinitions(routes.getRoutes());
+
+            return new ResponseEntity<>("Successfully added routes to Camel Context.", HttpStatus.OK);
+        }
+    
+        @DeleteMapping("/{routeId}")
+        public ResponseEntity<String> removeRoute(@PathVariable("routeId") String routeId) {
+            camelContext.stopRoute(routeId);
+            camelContext.removeRoute(routeId);
+
+            return new ResponseEntity<>("Successfully stopped and removed route with ID " + routeId, HttpStatus.OK);
+        }
+    }
+        
+*Exception handling has been omitted for brevity.*               
+
+##### Endpoints for beans
+
+Create another Spring *RestController* with a field of type 
+```org.springframework.context.support.GenericApplicationContext```. The *GenericApplicationContext* instance can be 
+obtained through autowiring and will be used to add and remove beans at runtime. Again, add two methods to this class, 
+one for adding beans read from an XML file and one for removing beans using their ID. 
+    
+    import org.springframework.beans.factory.annotation.Autowired;
+    import org.springframework.beans.factory.support.BeanDefinitionRegistry;
+    import org.springframework.beans.factory.xml.XmlBeanDefinitionReader;
+    import org.springframework.context.support.GenericApplicationContext;
+    import org.springframework.http.HttpStatus;
+    import org.springframework.http.ResponseEntity;
+    import org.springframework.web.bind.annotation.DeleteMapping;
+    import org.springframework.web.bind.annotation.PathVariable;
+    import org.springframework.web.bind.annotation.PostMapping;
+    import org.springframework.web.bind.annotation.RequestMapping;
+    import org.springframework.web.bind.annotation.RequestParam;
+    import org.springframework.web.bind.annotation.RestController;
+    import org.springframework.web.multipart.MultipartFile;
+    import org.xml.sax.InputSource;
+    
+    import java.io.StringReader;
+    
+    @RestController
+    @RequestMapping("/beans")
+    public class BeansController {
+    
+        private GenericApplicationContext applicationContext;
+    
+        @Autowired
+        public BeansController(GenericApplicationContext applicationContext) {
+            this.applicationContext = applicationContext;
+        }
+    
+        @PostMapping
+        public ResponseEntity<String> addBeans(@RequestParam("file") MultipartFile file) {
+            String xml = new String(file.getBytes());
+            XmlBeanDefinitionReader xmlBeanDefinitionReader = new XmlBeanDefinitionReader(applicationContext);
+            xmlBeanDefinitionReader.setValidationMode(XmlBeanDefinitionReader.VALIDATION_XSD);
+            xmlBeanDefinitionReader.loadBeanDefinitions(new InputSource(new StringReader(xml)));
+
+            return new ResponseEntity<>("Successfully added beans to Application Context.", HttpStatus.OK);
+        }
+    
+        @DeleteMapping("/{beanId}")
+        public ResponseEntity<String> removeBean(@PathVariable("beanId") String beanId) {
+            BeanDefinitionRegistry registry = (BeanDefinitionRegistry) applicationContext.getAutowireCapableBeanFactory();
+            registry.removeBeanDefinition(beanId);
+
+            return new ResponseEntity<>("Successfully removed bean with ID " + beanId, HttpStatus.OK);
+        }
+    } 
+        
+*Exception handling has been omitted for brevity.* 
+
+##### Adding routes and beans at runtime
+
+When the two *RestController* classes are implemented, you can now send XML files containing routes or beans to the 
+Camel application via HTTP using the paths defined in the *RestController* classes. They will be automatically added 
+to the context and, in case of routes, also started.
+
+The top-level tag for files containing routes must be the *routes* tag:
+
+    <routes xmlns="http://camel.apache.org/schema/spring">
+    
+        <route id="...">
+            ...
+        </route>
+        
+    </routes>
+    
+The top-level tag for files containing beans must be the *beans* tag:    
+
+    <beans xmlns="http://www.springframework.org/schema/beans"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="
+           http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://camel.apache.org/schema/spring http://camel.apache.org/schema/spring/camel-spring.xsd">
+
+        <bean id="..." class="...">
+            ...
+        </bean>    
+         
+    </beans> 
+    
+The files may contain more than one route or bean. In that case, all listed routes or beans will be added. If a route
+requires a certain bean to be present, the bean has to be added first! Otherwise, the route deployment will fail 
+with an ```org.apache.camel.FailedToCreateRouteException``` caused by an ```org.apache.camel.NoSuchBeanException```.  
 
 ## Defining Camel routes
 
@@ -123,7 +290,9 @@ Camel HTTP component should be added in any case:
 		<version>3.7.0</version>
 	</dependency>
 
-Hereinafter, example routes are given for using different Camel components as data sources/sinks.
+Hereinafter, example routes are given for using different Camel components as data sources/sinks. Depending on whether
+you're using [static](#initialstatic-route-deployment) or [dynamic](#dynamic-route-deployment) route deployment, the 
+routes (and beans) have to either be added to *camel-context.xml* or sent to the Camel application at runtime. 
 
 ### Provider
 
@@ -133,28 +302,26 @@ as a resource's data. In all cases, a resource with the specified ID has to be c
 #### HTTP
 
 As the Camel HTTP component should already have been added to the POM, no further dependencies are required. Using an 
-HTTP backend also does not require any additional beans to be defined. Therefore, only the route definition has to be 
-added to *camel-context.xml*. 
+HTTP backend also does not require any additional beans to be defined. Therefore, only the route definition has to 
+added.
 
 The Camel HTTP component cannot be used as a consumer, i.e. that it cannot be used in a *from* tag and thus cannot be 
 used as the start of a route. A simple workaround is to use a timer as the route start and then call the HTTP backend.
 
-	<camelContext id="camelContext" xmlns="http://camel.apache.org/schema/spring">
-		<route id="http-to-dsc-example">
+    <route id="http-to-dsc-example">
 
-			<from uri="timer://foo?delay=10000&amp;period=15000"/>
+        <from uri="timer://foo?delay=10000&amp;period=15000"/>
 
-			<setHeader name="CamelHttpMethod"><constant>GET</constant></setHeader>
-			<to uri="http://http-demo-backend:8090/demo"/>
-			
-			<convertBodyTo type="java.lang.String"/>
+        <setHeader name="CamelHttpMethod"><constant>GET</constant></setHeader>
+        <to uri="http://http-demo-backend:8090/demo"/>
+        
+        <convertBodyTo type="java.lang.String"/>
 
-			<setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
-			<setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
-			<to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
+        <setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
+        <setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
+        <to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
 
-		</route>
-	</camelContext>	
+    </route>
 	
 This route will start every 15 seconds (with an initial delay of 10 seconds), make an HTTP GET call to the backend and 
 send that to the connector as the data of the resource with ID *3bc8731a-0d82-4899-a3a6-88ab10f31223*.
@@ -173,7 +340,7 @@ For Spring to be able to load the database driver for the database connection, t
 management system (e.g. PostgreSQL, MySQL) has to be added to the POM as well.	
 	
 When using the Camel SQL component, the database to use has to be configured in a bean. Therefore, add a data source 
-bean definition to *camel-context.xml*:
+bean:
 
 	<bean id="testDataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
 		<property name="url" value="jdbc:postgresql://postgres:5432/testdb"/>
@@ -182,26 +349,20 @@ bean definition to *camel-context.xml*:
 		<property name="password" value="12345"/>
 	</bean>
 
-	<camelContext id="camelContext" xmlns="http://camel.apache.org/schema/spring">
-		
-	</camelContext>
+Afterwards, the route definition can be added. The query to use when fetching data from the database has to be specified
+in the URI of the *from* tag:
 
-Afterwards, the route definition can be added inside the *camelContext* tag. The query to use when fetching data from 
-the database has to be specified in the URI of the *from* tag:
+    <route id="http-to-dsc-example">
 
-	<camelContext id="camelContext" xmlns="http://camel.apache.org/schema/spring">
-		<route id="http-to-dsc-example">
+        <from uri="sql:select * from test?initialDelay=10000&amp;delay=15000&amp;useIterator=false&amp;dataSource=#testDataSource"/>
+        
+        <convertBodyTo type="java.lang.String"/>
 
-			<from uri="sql:select * from test?initialDelay=10000&amp;delay=15000&amp;useIterator=false&amp;dataSource=#testDataSource"/>
-			
-			<convertBodyTo type="java.lang.String"/>
+        <setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
+        <setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
+        <to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
 
-			<setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
-			<setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
-			<to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
-
-		</route>
-	</camelContext>	
+    </route>
 
 This route will start every 15 seconds (with an initial delay of 10 seconds), fetch data from the database using the 
 specified query and send that to the connector as the data of the resource with ID 
@@ -226,21 +387,19 @@ opposed to the MQTT component, implemented using the *Eclipse Paho* library. Add
 	</dependency> 
 	
 Using the Paho component does not require additional beans to be defined, as all information required for the 
-connection can be given in the URI of the *from* tag. Therefore, only the route has to added to *camel-context.xml*:
+connection can be given in the URI of the *from* tag. Therefore, only the route has to added:
 
-	<camelContext id="camelContext" xmlns="http://camel.apache.org/schema/spring">
-		<route id="http-to-dsc-example">
+    <route id="http-to-dsc-example">
 
-			<from uri="paho:test-topic?brokerUrl=tcp://mosquitto:1883"/>
-			
-			<convertBodyTo type="java.lang.String"/>
+        <from uri="paho:test-topic?brokerUrl=tcp://mosquitto:1883"/>
+        
+        <convertBodyTo type="java.lang.String"/>
 
-			<setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
-			<setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
-			<to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
+        <setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
+        <setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
+        <to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
 
-		</route>
-	</camelContext>	
+    </route>
 
 This route will be triggered whenever a new message is published to the topic with name *test-topic* at the MQTT broker 
 located at *tcp://mosquitto:1883* and send that message's payload to the connector as the data of the resource with ID
@@ -260,25 +419,23 @@ For Camel to be able to write to a file, the Camel file component has to be adde
 		<version>3.7.0</version>
 	</dependency>
 
-No additional beans have to be defined to use the file component, so only the route has to be added to 
-*camel-context.xml*. As the route starts with fetching data from the connector using HTTP and the Camel HTTP component 
-cannot be used as a consumer, a timer is used as the route start.
+No additional beans have to be defined to use the file component, so only the route has to be added. As the route starts
+with fetching data from the connector using HTTP and the Camel HTTP component cannot be used as a consumer, a timer 
+is used as the route start.
 
-	<camelContext id="camelContext" xmlns="http://camel.apache.org/schema/spring">
-		<route id="http-to-dsc-example">
+    <route id="http-to-dsc-example">
 
-			<from uri="timer://foo?delay=10000&amp;period=15000"/>
+        <from uri="timer://foo?delay=10000&amp;period=15000"/>
 
-			<setHeader name="CamelHttpMethod"><constant>POST</constant></setHeader>
-			<setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
-			<to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
-			
-			<convertBodyTo type="java.lang.String"/>
+        <setHeader name="CamelHttpMethod"><constant>POST</constant></setHeader>
+        <setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
+        <to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
+        
+        <convertBodyTo type="java.lang.String"/>
 
-			<to uri="file:/output?fileName=resourcedata.txt"/>
+        <to uri="file:/output?fileName=resourcedata.txt"/>
 
-		</route>
-	</camelContext>	
+    </route>
 	
 This route will start every 15 seconds (with an initial delay of 10 seconds), fetch the data of the connector's 
 resource with ID *3bc8731a-0d82-4899-a3a6-88ab10f31223* and write it to a file located at */output/resourcedata.txt*.	
