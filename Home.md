@@ -79,3 +79,5 @@ For roadmap details, see [here](https://github.com/FraunhoferISST/DataspaceConne
 | Ids-ready Test              | ISST        | done   | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#ids-ready-test)             |      |
 | Config Manager Integration  | ISST        | done   | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#config-manager-integration) |      |
 | Basic Policy Negotiation    | ISST        | done   | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#basic-policy-negotiation)   |      |
+| Support Resource Update Messages    | ISST        | done   | |
+| Backend Parametrization    | ISST        | done   | [here](https://github.com/International-Data-Spaces-Association/DataspaceConnector/wiki/Parametrized-Backend-Calls) |
