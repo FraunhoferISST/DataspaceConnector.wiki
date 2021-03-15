@@ -12,6 +12,7 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 | 2        | Software Tests                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-tests)                        |  |
 | 1        | Software Documentation                |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-documentation)                |  |
 | 3        | Amazon AWS                            |             |             |  |  |
+| 1        | Audit Logging                            |             |             |  |  |
 
 ## IDS-Functionality
 
