@@ -23,9 +23,9 @@ Responsible for this are mainly [@juliapampus](https://github.com/juliapampus), 
 | Q1/21    | Routing (e.g. Apache Camel)            | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#routing-eg-apache-camel)     |   |
 |          | App (Store) Integration                | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#app-store-integration)       |   |
 |          | Query Broker                           | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#query-broker)                |   |
-|          | Integration of IDSCP 2.0               | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#integration-of-idscp-20)     |   |
-|          | IDS-LDP Integration                    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#ids-ldp-integration)         |   |
-|          | Support Query Parameters               | ISST        | in progress |                                                |   |
+|          | Integration of IDSCP 2.0               | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#integration-of-idscp-20)     | postponed to Q2 |
+|          | IDS-LDP Integration                    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#ids-ldp-integration)         | postponed to Q2 |
+|          | Support Query Parameters               | ISST        | in review   |                                                |   |
 |          | Basic Clearing House Integration       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#clearing-house-integration)  | in revision |
 | Q2/21    | Usage Control Extension                | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#usage-control-extension)     |   |
 |          | Support ParIS                          | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-paris)               |   |
