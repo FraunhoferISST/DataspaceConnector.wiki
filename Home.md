@@ -63,10 +63,10 @@ For roadmap details, see [here](https://github.com/FraunhoferISST/DataspaceConne
 
 | Task                       | Responsible | Status  | Description                                  | Note |
 |:---------------------------|:------------|:--------|:---------------------------------------------|:-----|
-| Database Improvement       | ISST        | done    | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#database-improvement)      |      |
+| Database Improvement       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#database-improvement)      |      |
 | Exception Handling         | ISST        | done    | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#exception-handling)        |      |
 | Logging                    | ISST        | done    | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#logging)                   |      |
-| Code Quality Improvements  | ISST        | done    | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#code-quality-improvements) |      |
+| Code Quality Improvements  | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#code-quality-improvements) |      |
 
 ### IDS Functionality
 
