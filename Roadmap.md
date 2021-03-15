@@ -31,6 +31,7 @@ Responsible for this are mainly [@juliapampus](https://github.com/juliapampus), 
 |          | Support ParIS                          | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-paris)               |   |
 |          | Support Vocabulary Provider            | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#support-vocabulary-provider) |   |
 |          | Extended Clearing House Integration    | ISST        |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#clearing-house-integration)  |   |
+|          | Support of complex REST backends       | ISST        | in progress |                                                | IDS-proxy |
 
 ## Open Topics
 
