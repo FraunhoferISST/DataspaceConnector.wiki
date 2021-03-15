@@ -6,7 +6,7 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 
 | Priority | Task                                  | Responsible | Status      | Description                                              | Note        |
 |----------|:--------------------------------------|:------------|:------------|:---------------------------------------------------------|:------------|
-| 2        | Connector Orchestration in Kubernetes | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#connector-orchestration-in-kubernetes) | modifications have been made |
+| 2        | Connector Orchestration in Kubernetes |             | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#connector-orchestration-in-kubernetes) | modifications have been made |
 | 3        | Network Support                       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#network-support)                       |  |
 | 2        | User Management                       |             |             | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#user-management)                       |  |
 | 2        | Software Tests                        |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-tests)                        |  |
