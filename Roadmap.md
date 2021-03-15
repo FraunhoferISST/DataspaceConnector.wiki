@@ -13,6 +13,8 @@ This list follows no timeline. Instead, individual tasks can be priority-assigne
 | 1        | Software Documentation                |             | ongoing     | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#software-documentation)                |  |
 | 3        | Amazon AWS                            |             |             |  |  |
 | 1        | Audit Logging                            |             |             |  |  |
+| 1| Code Quality Improvements  | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#code-quality-improvements) |      |
+| 1| Database Improvement       | ISST        | in progress | [here](https://github.com/FraunhoferISST/DataspaceConnector/wiki/roadmap#database-improvement)      |      |
 
 ## IDS-Functionality
 
