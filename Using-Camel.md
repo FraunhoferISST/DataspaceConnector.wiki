@@ -352,7 +352,7 @@ bean:
 Afterwards, the route definition can be added. The query to use when fetching data from the database has to be specified
 in the URI of the *from* tag:
 
-    <route id="http-to-dsc-example">
+    <route id="sql-to-dsc-example">
 
         <from uri="sql:select * from test?initialDelay=10000&amp;delay=15000&amp;useIterator=false&amp;dataSource=#testDataSource"/>
         
@@ -389,7 +389,7 @@ opposed to the MQTT component, implemented using the *Eclipse Paho* library. Add
 Using the Paho component does not require additional beans to be defined, as all information required for the 
 connection can be given in the URI of the *from* tag. Therefore, only the route has to added:
 
-    <route id="http-to-dsc-example">
+    <route id="mqtt-to-dsc-example">
 
         <from uri="paho:test-topic?brokerUrl=tcp://mosquitto:1883"/>
         
@@ -423,7 +423,7 @@ No additional beans have to be defined to use the file component, so only the ro
 with fetching data from the connector using HTTP and the Camel HTTP component cannot be used as a consumer, a timer 
 is used as the route start.
 
-    <route id="http-to-dsc-example">
+    <route id="dsc-to-file-example">
 
         <from uri="timer://foo?delay=10000&amp;period=15000"/>
 
@@ -474,6 +474,8 @@ used (note that this requires a Dockerfile to be added to the Camel application 
 		container_name: camel
 		build:
 		  path/to/CamelApplication
+		ports:
+		  - "8088:8088"
 		volumes:  
 		  - ./path/to/camel-context.xml:/some/path/camel-context.xml
 
@@ -483,6 +485,53 @@ also add all services required for the routes, like a database or an MQTT broker
 
 ## Using apps
 
-When using Camel, data apps can be integrated into the routes. There is currently an ongoing discussion on how to 
-use data apps in Camel routes and how to transfer usage control relevant information to these apps. An example route
-for app usage will be added here as soon as a consensus has been reached.
+When using Camel, data apps can be integrated into the routes. In the following, it will be described how to achieve 
+this. If possible, a data app should provide one HTTP endpoint for both input and output. The data transferred in a 
+route can therefore be sent to this endpoint using the Camel HTTP component. The app's result will then be synchronously 
+returned as the response. Besides the actual data, an app may also require information about the usage policy associated 
+with this data to be able to enforce usage control. To not be bound to a specific payload format, this additional 
+information is not sent as part of the payload, but rather added in HTTP headers. Thus, it is still sent in the same 
+request as the corresponding data, but is clearly separated from it. Camel offers the possibility to set Camel headers 
+for a message, that in case of communicating via HTTP will be mapped to HTTP headers once an endpoint is called. The 
+Camel headers can therefore be used for setting the additional information.
+
+The additional headers for calling a data app are:
+- **TargetDataUri**: URI of the artifact that is being transferred
+- **ContractId**: ID of the contract associated with the transferred artifact
+- **AppName**: name of the app the message is sent to
+- **AppUri**: URI of the app the message is sent to
+
+Based on this, a route that includes a data app looks as follows:
+
+    <route id="backend-to-app-to-dsc-example">
+    
+        <from uri="timer://foo?delay=10000&amp;period=20000"/>
+        <setHeader name="CamelHttpMethod"><constant>GET</constant></setHeader>
+        <to uri="http://http-demo-backend:8090/demo"/>
+        <convertBodyTo type="java.lang.String"/>
+
+        <setHeader name="TargetDataUri">
+            <constant>
+                http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223
+            </constant>
+        </setHeader>
+        <setHeader name="ContractId">
+            <constant>
+                https://w3id.org/idsa/autogen/contractOffer/591467af-9633-4a4e-8bcf-47ba4e6679ea
+            </constant>
+        </setHeader>
+        <setHeader name="AppName"><constant>Demo App</constant></setHeader>
+        <setHeader name="AppUri"><constant>http://demo-app:5000</constant></setHeader>
+        
+        <setHeader name="CamelHttpMethod"><constant>POST</constant></setHeader>
+        <to uri="http://demo-app:5000?socketTimeout=10000"/>
+
+        <setHeader name="CamelHttpMethod"><constant>PUT</constant></setHeader>
+        <setHeader name="Authorization"><constant>Basic YWRtaW46cGFzc3dvcmQ=</constant></setHeader>
+        <to uri="http://dataspace-connector:8080/admin/api/resources/3bc8731a-0d82-4899-a3a6-88ab10f31223/data"/>
+
+    </route>
+    
+This example route fetches data from an HTTP backend, sets the usage control relevant headers using the *setHeader* tag
+and then sends the data and the headers to a data app. The response returned by the app is sent to the Dataspace 
+Connector as the data of an existing resource.    
