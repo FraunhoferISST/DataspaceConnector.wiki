@@ -475,7 +475,7 @@ used (note that this requires a Dockerfile to be added to the Camel application 
 		build:
 		  path/to/CamelApplication
 		ports:
-		  - "8088:8088"
+		  - "9090:9090"
 		volumes:  
 		  - ./path/to/camel-context.xml:/some/path/camel-context.xml
 
